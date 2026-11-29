@@ -39,6 +39,10 @@ export default function Home() {
               </span>
             ))}
           </p>
+          <p className="mt-3 max-w-2xl text-xs text-balance text-muted-foreground">
+            Only games sold on Steam are supported. Epic Games Store titles like Fortnite won&apos;t
+            show up in search.
+          </p>
         </WordmarkHero>
         <HowItWorks />
       </main>
