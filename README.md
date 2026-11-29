@@ -34,3 +34,17 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Prices
+
+Each recommended part shows the lowest price found at Best Buy and Amazon. Prices come from `data/prices.json`, a snapshot written by a script, so the site never calls a paid API while someone is browsing.
+
+To fill or refresh the snapshot:
+
+1. Sign up at [searchapi.io](https://www.searchapi.io) (100 free requests, no card) and put your key in `.env.local` as `SEARCHAPI_API_KEY` (see `.env.example`).
+2. Run `npm run prices`. It looks up every catalogue part at both stores, about 70 requests in total, and saves after each one.
+3. Commit `data/prices.json` and deploy.
+
+The free plan only allows 20% of its credits per hour, so the first run stops partway. Run `npm run prices` again an hour later and it picks up where it left off. `npm run prices -- --all` re-checks everything.
+
+Title matching rules for each part live in `lib/hardware.ts`; parts with no snapshot entry show "Price comparison coming soon".

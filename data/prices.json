@@ -1,0 +1,664 @@
+{
+  "results": {
+    "Intel Arc A380": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:24:57.001Z",
+        "listing": {
+          "title": "ASRock - Intel Arc A380 Challenger ITX 6GB GDDR6 OC PCIe 4.0 Graphic Card - Black",
+          "price": 198.98,
+          "url": "https://www.bestbuy.com/product/asrock-intel-arc-a380-challenger-itx-6gb-gddr6-oc-pcie-4-0-graphic-card-black/C34K265CVQ/sku/12077677",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:24:58.422Z",
+        "listing": {
+          "title": "Intel Arc A380 Challenger ITX 6GB OC, 2250MHz GPU, 6GB GDDR6 96-bit, PCIe 4.0, Single Fan, 0dB Silent, DP 2.0, HDMI 2.0b",
+          "price": 189.99,
+          "url": "https://www.amazon.com/ASRock-Challenger-2250MHz-96-bit-Single/dp/B0BFD8DSM3/ref=sr_1_1?dib=eyJ2IjoiMSJ9.OgMiQe9t8NuREvIQfatZ21_cKQGwQr3kHmW7t6aA7tmGHL5acQUJ4lMjjz2qcKKnYjr9V8FdkwlAMg7iNLvDsONht4tZi0P6FXz2eCumCV2SwpUuisEslBNsIJf5MuCS4P3BvuTIwzzQMUzu66KpUzpkenv4uipx6Qor0e3xEtRssVXd2VaAcZ0r5Rr30zd9-sr80jKK6O6cDuEBFvDWv3fbUbH8Vo7bEd4_uGV2obQ.nS0EhqS9p2JS4WV1VQImTlIvWXyRxeta6dq3koAwUag&dib_tag=se&keywords=Intel+Arc+A380&qid=1795973097&sr=8-1",
+          "inStock": true
+        }
+      }
+    },
+    "GeForce RTX 3050 8GB": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:00.997Z",
+        "listing": {
+          "title": "MSI - NVIDIA RTX 3050 VENTUS 2X XS 8G OC - 8GB GDDR6 - PCI Express 4.0 - Graphics Card - Black",
+          "price": 359.99,
+          "url": "https://www.bestbuy.com/product/msi-nvidia-rtx-3050-ventus-2x-xs-8g-oc-8gb-gddr6-pci-express-4-0-graphics-card-black/J3P7TXLPTT/sku/6560971",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:25:04.896Z",
+        "listing": {
+          "title": "Gaming GeForce RTX 3050 8GB GDRR6 Boost Clock: 1807 MHz 128-Bit HDMI/DP PCIe 4 Torx Twin Fans Ampere OC Graphics Card (RTX 3050 Ventus 2X XS 8G OC)",
+          "price": 349.99,
+          "url": "https://www.amazon.com/MSI-RTX-3050-OC-Ventus/dp/B0CBL4YJT5/ref=sr_1_7?dib=eyJ2IjoiMSJ9.o_Apd2zNdvnTy9U8vDFootjXNCuAMS-Y_9JZm5-Ipaxs2HmqPTOux_pZBvIo7O6NeMb1oPIWZuVgTE99fLECI-XOcHJUpt8KYyAcixCVVxFh34V1W136fjbqQ5Q_Il6VyaNr1j_gqoFa9wVPNNI1WusriFxTk2uApHHaibNvctJPhvfjKBBHr6U6cDmRc3XrQr8vIgUal05Oje_2dq47tVV-UeIe7HBr7g_DKvV_9rE.thUJJXO5_feJiC9KLTimpzyH8pltEXUqYbjOOPSotqY&dib_tag=se&keywords=GeForce+RTX+3050+8GB&qid=1795973103&sr=8-7",
+          "inStock": true
+        }
+      }
+    },
+    "Intel Arc B570": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:08.451Z",
+        "listing": null
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:37:02.830Z",
+        "listing": null
+      }
+    },
+    "GeForce RTX 5060 8GB": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:12.244Z",
+        "listing": {
+          "title": "PNY - NVIDIA GeForce RTX 5060 Overclocked 8GB GDDR7 PCI Express 5.0 Graphics Card with Dual Fan - Black",
+          "price": 449.99,
+          "url": "https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5060-overclocked-8gb-gddr7-pci-express-5-0-graphics-card-with-dual-fan-black/JXF2C4R7LJ/sku/6630575",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:25:13.727Z",
+        "listing": {
+          "title": "msi Gaming RTX 5060 8G Ventus 2X OC Graphics Card (8GB GDDR7,128-bit, Extreme Performance: 2535 MHz, DisplayPort x3 2.1a, HDMI 2.1b, NVIDIA Blackwell Architecture)",
+          "price": 519.99,
+          "url": "https://www.amazon.com/Gaming-Graphics-128-bit-Extreme-Performance/dp/B0F4L94YZH/ref=sr_1_6?dib=eyJ2IjoiMSJ9.GcdYip-3cnKFwK6mK2yg1-8E4w28hSxXeLhp3Ic9shfWh3ZaAKZrzneVxG6tsEUlvcxC8MXKZYRCFm1yKn6SXkO1ztox14DIDjjqTY5QE65XtZwhyI5zNDGKMADg90CMmp8fnqNi1PO4_Uz86ZRu94tRY3i9_0lfRmFQR73sZm9dBSwfRxNoPMa5NaWJS_EpULg-uBxK_Uy4CAFOxWk0dU_9qW4KElrj_C39SA3QSXI.XMfscisy7WKoFNXSVRRy2jU6uFbL94VnoRhDovBpe8c&dib_tag=se&keywords=GeForce+RTX+5060+8GB&qid=1795973112&sr=8-6",
+          "inStock": true
+        }
+      }
+    },
+    "GeForce RTX 5060 Ti 16GB": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:17.071Z",
+        "listing": {
+          "title": "PNY - NVIDIA GeForce RTX 5060 Ti Overclocked 16GB GDDR7 PCI Express 5.0 Graphics Card with Dual Fan - Black",
+          "price": 799.99,
+          "url": "https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5060-ti-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-dual-fan-black/JXF2C465C5/sku/6630626",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:25:19.428Z",
+        "listing": {
+          "title": "Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition Gaming Graphics Card",
+          "price": 799.99,
+          "url": "https://www.amazon.com/ASUS-GeForce-GDDR7-Gaming-Graphics/dp/B0F7WB6LSH/ref=sr_1_1?dib=eyJ2IjoiMSJ9.HCVB1lrfzFgYPBjVzQ-WAUcQd_kdIlR_IGoO5Ww_ydDVJREZNAXTqofoCxOuesbj-HGRph_PEMi6kxlon633C7SVd8EsepgetssYgd0-63n6esEq7eRBN7f1BO8gjnzHXtgNINIApt9-q33BLVsfGBWGI3sf57aZ792Ql-OoFNzohjciIlTogUYKUPjWtBHlJ3a17438Jl6aA8fRVJd8EIMEOWMfnYJn4XSrV9_Cndo.-1ouXoY_HEC-jtPKIPLo11JlC0Z1oz0mAYVC0SIKBjc&dib_tag=se&keywords=GeForce+RTX+5060+Ti+16GB&qid=1795973118&sr=8-1",
+          "inStock": true
+        }
+      }
+    },
+    "GeForce RTX 5070 Ti": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:23.279Z",
+        "listing": {
+          "title": "ASUS - PRIME NVIDIA GeForce RTX 5070 Ti 16GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+          "price": 1199.99,
+          "url": "https://www.bestbuy.com/product/asus-prime-nvidia-geforce-rtx-5070-ti-16gb-gddr7-pci-express-5-0-graphics-card-black/JJGGLHJX5W/sku/6614744",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:25:25.354Z",
+        "listing": {
+          "title": "Gaming RTX 5070 Ti 16G Ventus 3X PZ OC Black Graphics Card (16GB GDDR7, 256-bit, Extreme Performance: 2482 MHz, DisplayPort x 3 2.1a, HDMI 2.1b, NVIDIA Blackwell Architecture)",
+          "price": 1619.99,
+          "url": "https://www.amazon.com/msi-Graphics-256-bit-Extreme-Performance/dp/B0G4RB6NNH/ref=sr_1_12?dib=eyJ2IjoiMSJ9.Sgicn3nGbIJ9TIENt-FYIfood1gU8zHVmmDrTk-EaNn-x2FW-Fp6oeXUJy65cMqHQiba185S4nhr87__WahKTmkfSwCip1pe77OB4hC1xfytO6xcodjazcnapJAACeQTi3c2CQKytWeNLoW3EZJxg4cR3fEBmVVU7Dk-1Ieae3gJ3R1H5LPcd04HuPu7YHVGZU7UtCIn6e0Yg7ead7NHgeJOzERd7TGhLx4xD36bnLg.04U9xjPOvvdbOatTUbFvwz4PUmUse1L2SrKpaTWBiuc&dib_tag=se&keywords=GeForce+RTX+5070+Ti&qid=1795973123&sr=8-12",
+          "inStock": true
+        }
+      }
+    },
+    "GeForce RTX 5080": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:29.010Z",
+        "listing": {
+          "title": "PNY - NVIDIA GeForce RTX 5080 Overclocked 16GB GDDR7 PCI Express 5.0 Graphics Card with Triple Fan - Black",
+          "price": 2349.99,
+          "url": "https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5080-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/JXF2C46ZZH/sku/6616903",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:25:30.362Z",
+        "listing": {
+          "title": "PNY NVIDIA GeForce RTX™ 5080 OC Triple-Fan Graphics Card",
+          "price": 2184.99,
+          "url": "https://www.amazon.com/PNY-GeForce-Overclocked-Graphics-2-9-Slot/dp/B0DTJFZ4YS/ref=sr_1_1?dib=eyJ2IjoiMSJ9.3fzTS05W65IMSS6nTvTuTSfDLVF2tqr3mFMlKTqHwBfCsjvVcWroyriUKQX9066rPEVMI6bpnukbpdsk5K10KH0Mng86VQibthjKk2ArvfJeio9k2VI8TbQiqjfKJRsRPmUNLVTRk4LUt5snwCYkEcpMmWC9r17pVtlJgcZYXzOtgOSU-MLG6xGQrxEgXMBgUeGsSGmSvdwO7spm5oYSa1cu8fiH0uapuDvR_KL3_xQ.faYdeLFJMu8uFtaVp7bLND7qM7NzrUw01mC0SAh5uZc&dib_tag=se&keywords=GeForce+RTX+5080&qid=1795973129&sr=8-1",
+          "inStock": true
+        }
+      }
+    },
+    "Intel Core i3 12100F": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:34.803Z",
+        "listing": {
+          "title": "Intel - Core i3-12100F 12th Generation - 4 Core - 8 Thread - 3.3 to 4.3 GHz - LGA1700 - Desktop Processor",
+          "price": 147.99,
+          "url": "https://www.bestbuy.com/product/intel-core-i3-12100f-12th-generation-4-core-8-thread-3-3-to-4-3-ghz-lga1700-desktop-processor/JXZRJ5KGJF/sku/12090849",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:25:37.240Z",
+        "listing": {
+          "title": "Core™ i3-12100F 12th Generation Desktop Processor (Base Clock: 3.3GHz, 4 Cores, LGA1700, RAM DDR4 and DDR5 up to 128GB)",
+          "price": 137.99,
+          "url": "https://www.amazon.com/Intel-i3-12100F-processor-Smart-Cache/dp/B09MDGKQLY/ref=sr_1_1?dib=eyJ2IjoiMSJ9.uNA79ynQirhBnkCHiRrT-w5WyZyUSdI0L0vGmnDSS-VGHWoqA2G163mp-dwM9o8WEfmeVZsiEW4oYlWQvj46H-8nhRD_kpNGaKCCE0sSq1OX8PszuYXHUkpSz5wm1yZ-PQbuyHoJJfEP5Tisma8ZqGjq0krHIJa4Mstmky_Py-G27lDUSveOCMfraGyDJx7lKuhOIwVopXny04_bi3AKo8pq2BMmpFEmWsBJ1s4jAqU.6Gv6Wby9jqWa1k8j0uRzUw1EHlOQ1uT_oK2b6g_iHf0&dib_tag=se&keywords=Intel+Core+i3+12100F&qid=1795973135&sr=8-1",
+          "inStock": true
+        }
+      }
+    },
+    "AMD Ryzen 5 5600": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:40.071Z",
+        "listing": {
+          "title": "AMD - Ryzen 5 5600 3.5 GHz Six-Core AM4 Processor - Black",
+          "price": 159.99,
+          "url": "https://www.bestbuy.com/product/amd-ryzen-5-5600-3-5-ghz-six-core-am4-processor-black/JXKQHH5CTQ/sku/13076017",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:25:42.240Z",
+        "listing": {
+          "title": "Ryzen 5 5600 6-Core, 12-Thread Unlocked Desktop Processor with Wraith Stealth Cooler",
+          "price": 138.89,
+          "url": "https://www.amazon.com/AMD-5600-12-Thread-Unlocked-Processor/dp/B09VCHR1VH/ref=sr_1_3?dib=eyJ2IjoiMSJ9.7dHE2N_fCrBpJLn62DtULCKEK2N_P4Ikl9xwnRvGxxJz7XjlB_ZTapBcKTf3Fr24MEqIPPZUk1FAm5bisraGlz5wJ9Ua6nJvILVxunwHxDsBA43hAAF6W6yERBbI5FV3X-ELK37wGcl7ghkLOhVi55lvaaLnhg5n_1yiS5AwzFxmeW4mZtNLLxNjm3k7LvxKB2T-GZH6UbokQYxccTrE7OCPPHGwexEVnpCYDLddrYs.3DBz0kfGcdxtB6ONoJS1MQbMebu8ps_eUu8WZfxV5gY&dib_tag=se&keywords=AMD+Ryzen+5+5600&qid=1795973140&sr=8-3",
+          "inStock": true
+        }
+      }
+    },
+    "AMD Ryzen 5 7600": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:44.825Z",
+        "listing": null
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:25:46.370Z",
+        "listing": {
+          "title": "Ryzen 5 7600 6-Core, 12-Thread Unlocked Desktop Processor",
+          "price": 250.6,
+          "url": "https://www.amazon.com/AMD-7600-12-Thread-Unlocked-Processor/dp/B0BMQJWBDM/ref=sr_1_3?dib=eyJ2IjoiMSJ9.vcjh98wfbebADz505M-Zkz74I48smCyJu-eTLRgl99NI421B9l77wWsBFbGBzFN5736oLo5h_IuEaSDs_aIg1rfvwG17RfRd_uOcUzSzeB-deEnnqnoauE4E_8MQAreb9uYtkuALf7ULFJJeML2fRMCCdk5O1Mi-ARqlZ3LIT8C7mkksuD9VrfibiiZzWw6nPyneg0VSMFzDhSd2sZAlkfWhJJPOlraS39MGCrcxd3I.cWi1YG226wAIJQxufGAv8qiZ7k5nXJXBIJ90EfOhKvw&dib_tag=se&keywords=AMD+Ryzen+5+7600&qid=1795973145&sr=8-3",
+          "inStock": true
+        }
+      }
+    },
+    "AMD Ryzen 7 9800X3D": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:49.086Z",
+        "listing": {
+          "title": "AMD - Ryzen 7 9800X3D 8-Core - 16-Thread 4.7 GHz (5.2 GHz Max Boost) Socket AM5 PCI Express 5.0 Unlocked Desktop Processor - Silver",
+          "price": 479,
+          "url": "https://www.bestbuy.com/product/amd-ryzen-7-9800x3d-8-core-16-thread-4-7-ghz-5-2-ghz-max-boost-socket-am5-pci-express-5-0-unlocked-desktop-processor-silver/JXKQHH5XSR/sku/6606318",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:25:51.405Z",
+        "listing": {
+          "title": "RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
+          "price": 410,
+          "url": "https://www.amazon.com/AMD-9800X3D-16-Thread-Desktop-Processor/dp/B0DKFMSMYK/ref=sr_1_1?dib=eyJ2IjoiMSJ9.9QK9P53XKHBuPTDooy4OgIy6SVpLxGoG7i5QI53LBlnCsegT3l4UNwRMozg14ZDpTnfFJZ6OXy2uKmQzO3kLwSqSEUHT1C5z_pJirHak3s84bMuw5HvTJj5zcfbI29WDNuce5cP1Qcw1bR4OOt47dCY_E_XNHP4QmRhzXbVZxkE6_vcTwxwBGSNLyTznMG5r8jcHi1fxroSpGhkbJg132oOT0Jp4cWCbakgpLk4PPXA.MXAUSXUnkRtwF1UvecKnRE-Jk8CSf0Y6gkkidvcgnsk&dib_tag=se&keywords=AMD+Ryzen+7+9800X3D&qid=1795973149&sr=8-1",
+          "inStock": true
+        }
+      }
+    },
+    "AMD Ryzen 5 5600G": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:25:56.256Z",
+        "listing": null
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:25:58.313Z",
+        "listing": null
+      }
+    },
+    "AMD Ryzen 5 8600G": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:26:00.944Z",
+        "listing": {
+          "title": "AMD - Ryzen 5 8600G 6-core - 12-thread – 4.3 GHz (5.0 GHz Max Boost) Socket AM5 Unlocked Desktop Processor - Silver",
+          "price": 255.82,
+          "url": "https://www.bestbuy.com/product/amd-ryzen-5-8600g-6-core-12-thread-4-3-ghz-5-0-ghz-max-boost-socket-am5-unlocked-desktop-processor-silver/JXKQHH5346/sku/12250999",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:26:02.757Z",
+        "listing": {
+          "title": "Ryzen 5 8600G",
+          "price": 185.98,
+          "url": "https://www.amazon.com/AMD-Ryzen-5-8600G/dp/B0CQ4GYTTX/ref=sr_1_1?dib=eyJ2IjoiMSJ9.lSRGbroRMIs8CJ2N12VaI7oygZxlx_I-Yju7G9P72RzH7aPMLqhFuprKRX9McU8bM_tn6Gwe_zi0IY8pdBCNgudo0UgmieZj9no9FY13Sj6MBr7deoZWtm4JDYszocrhbZojvi9Ynpzl944H4my1zzNW5tlDKmsFUyrTExBLyYn1i99WrA3b3d5YmFfSuoKvSdrwB9JUQLD4R3emQq9kUzNKL_h4vaCwFKjPMfMWe64.qpKg0vr86-k0qRaR8fO5CuFFOr_Q6vBFWEhyCAmHlM0&dib_tag=se&keywords=AMD+Ryzen+5+8600G&qid=1795973161&sr=8-1",
+          "inStock": true
+        }
+      }
+    },
+    "B550 micro ATX motherboard": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:26:05.687Z",
+        "listing": {
+          "title": "ASRock - B550M-HDV AM4 AMD B550 Micro ATX AMD Motherboard",
+          "price": 77.49,
+          "url": "https://www.bestbuy.com/product/asrock-b550m-hdv-am4-amd-b550-micro-atx-amd-motherboard/C34K264QQP/sku/12930835",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:26:07.547Z",
+        "listing": {
+          "title": "GIGABYTE B550M K AMD AM4 Micro-ATX Motherboard, Supports Ryzen 5000/4000/3000 Series Processors, DDR4, 3+3 Power Phase, 2X M.2, PCIe 4.0, USB 3.2 Gen 1, GbE LAN, Q-Flash",
+          "price": 59,
+          "url": "https://www.amazon.com/GIGABYTE-B550M-Micro-ATX-Realtek-Motherboard/dp/B0BTTZFQTP/ref=sr_1_1?dib=eyJ2IjoiMSJ9.pyFMUnXC_S5nrb-SxhIdFC_9om1wP1VETO6B7MZPUsWsCsAixUFlfgVISFtHOG32WaIjDqlWfC1clttbB-v0gva-Ah2gycGxDvhTnaWojRpzZ68SSi0yi0Aiy_ES9zg412j83YisM-S-R4yKyLk0-qKGXMW41otL4B1Yxxm7CxYM-kjuhDdnaJfJi1tHNFC4psYhuXpYb9k8oqSa895b0Ucum_tltuaJHS-Tx6UCUic.R7JxSifSaSUjmRfTbbRUV0FCb57lDlTzFtxLrDw8sSs&dib_tag=se&keywords=B550+micro+ATX+motherboard&qid=1795973166&sr=8-1",
+          "inStock": true
+        }
+      }
+    },
+    "B550 ATX motherboard": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:26:12.232Z",
+        "listing": {
+          "title": "MSI - B550 GAMING PLUS (Socket AM4) AMD B550 ATX DDR4 Motherboard - Black",
+          "price": 99.99,
+          "url": "https://www.bestbuy.com/product/msi-b550-gaming-plus-socket-am4-amd-b550-atx-ddr4-motherboard-black/J3P7TXJVK7/sku/6424047",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:26:18.716Z",
+        "listing": {
+          "title": "GIGABYTE B550 Gaming X V2 AMD AM4 ATX Motherboard, Supports Ryzen 5000/4000/3000 Series Processors, DDR4, 10+3 Power Phase, 2X M.2, PCIe 4.0, Front USB-C, GbE LAN, Q-Flash Plus, RGB Fusion",
+          "price": 89.99,
+          "url": "https://www.amazon.com/Gigabyte-B550-Gaming-Ryzen-Motherboard/dp/B08LGKGBKT/ref=sr_1_3?dib=eyJ2IjoiMSJ9.MftHzA-w85vihkdJNjHI1zZpg99Rk5wo-PtWJ3gqHoqDV6hOEjEkhQa17Y7voYT1n0podqT8X99rjzkoA7VicAxEbAVGWmWfxc93CVjAyZuEsEi8N8x2MihJmvyYzVH0RinsTVmlHKmg87nbHpGJQNjJK0cI1I50SPaltqONwt7JK2zxKgqNWjHOkTJ8bGX03UeZTNyVgo3JpgZFS5LEayxpHSvPGtg82h5ZFqSjbqE.Hrj2xe222tv7-q81ccFHlAugEa8ynA7C-alRWGNw0eY&dib_tag=se&keywords=B550+ATX+motherboard&qid=1795973173&sr=8-3",
+          "inStock": true
+        }
+      }
+    },
+    "B650 micro ATX motherboard": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:26:22.366Z",
+        "listing": {
+          "title": "ASRock - B650M-HDV/M.2 White AM5 AMD B650 Micro ATX Motherboard",
+          "price": 128.49,
+          "url": "https://www.bestbuy.com/product/asrock-b650m-hdv-m-2-white-am5-amd-b650-micro-atx-motherboard/C34K264672/sku/12804574",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:26:24.115Z",
+        "listing": {
+          "title": "ASRock B650M-HM.2+ AMD AM5 Micro-ATX Motherboard, Supports AMD Ryzen 9000/8000/7000 Series Processors, DDR5 6400+ (OC), PCIe 5.0 M.2, Gigabit LAN, 6+1+1 Power Phase",
+          "price": 89.99,
+          "url": "https://www.amazon.com/ASRock-B650M-H-Motherboard-Type-C-DisplayPort/dp/B0CJTB2QV2/ref=sr_1_2?dib=eyJ2IjoiMSJ9.5Qwfz7YLTStnS30FrDCKlESmXuLx6hYoRLsq4YfqAIUG65EIiL8zflttRy3avhsFoowLQEbFvIs1qL3vD4zwcoJ5KYu5oXDxFl0Km44fH4Hj0OKmoL6-EZQJgaPawSXf00-kNm566pvJkmlteRByQJwGwRg4tV6edub_8uw_JMFiGEIzUF85T8EmTyt5nFlra6yf6hqpkDekatFhKmvQMDuRolHDAMtonZ1yNbMgDCw.8dxFJnwkFOoh9_DHDq3k3loUEypHvBF1Ii-hxVYJKLs&dib_tag=se&keywords=B650+micro+ATX+motherboard&qid=1795973182&sr=8-2",
+          "inStock": true
+        }
+      }
+    },
+    "B650 ATX motherboard": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:26:26.574Z",
+        "listing": {
+          "title": "GIGABYTE - B650 EAGLE AX (Socket AM5) AMD B650 ATX DDR5 Wi-Fi 6E Motherboard - Black",
+          "price": 109.99,
+          "url": "https://www.bestbuy.com/product/gigabyte-b650-eagle-ax-socket-am5-amd-b650-atx-ddr5-wi-fi-6e-motherboard-black/J3ZW92VHW2/sku/6582206",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:26:28.838Z",
+        "listing": {
+          "title": "GIGABYTE B650 Eagle AX AM5 LGA 1718 ATX Motherboard, DDR5, Triple M.2 Slots (1x PCIe 5.0, 2X PCIe 4.0), USB 3.2 Gen2x2 Type-C, WiFi 6E, Realtek GbE LAN",
+          "price": 109,
+          "url": "https://www.amazon.com/GIGABYTE-B650-AX-Triple-Realtek/dp/B083TZ68H1/ref=sr_1_1?dib=eyJ2IjoiMSJ9.4AYOs31DV-oZC0TytYWgRI1qtg8SwnqTrLOz3pcvohCW17WgH0VZDS8BMRoqPxeSJUp-52eu-8L1KnWvGm6a5VKGy3T7Cbs5-WmpK0lrdJq7mRMiwBpegDFPGNxrhB0b3MKViLn1VgycDGK5kyn1KEDLdOWeVQkJeYYooqENHFmGsla8-N0vClv_2640bda9i6MIGs8zKLZQL-r00KhoMk3t5rVlNNu_aTPaLA4rcTI.uPhHBnt52Cd18CnCTEW9T5q2owH4W-vs-D3GxN--b7o&dib_tag=se&keywords=B650+ATX+motherboard&qid=1795973187&sr=8-1",
+          "inStock": true
+        }
+      }
+    },
+    "B760 DDR4 micro ATX motherboard": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:26:31.324Z",
+        "listing": {
+          "title": "MSI - PRO B760M-P DDR4 LGA 1700 Micro-ATX Motherboard B760MPD4",
+          "price": 116.99,
+          "url": "https://www.bestbuy.com/product/msi-pro-b760m-p-ddr4-lga-1700-micro-atx-motherboard-b760mpd4/J3P7TXGWXQ/sku/11013449",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:26:32.568Z",
+        "listing": {
+          "title": "ASUS B760M-AYW WiFi D4 II Intel® B760 (LGA 1700) microATX mATX Motherboard, PCIe 5.0 x16 Support, Two M.2 Slots, DDR4, Realtek 2.5Gb Ethernet, Wi-Fi 6, HDMI, SATA 6 Gbps, Front USB 5Gbps, Aura Sync",
+          "price": 84.99,
+          "url": "https://www.amazon.com/ASUS-B760M-AYW-D4-II-Motherboard/dp/B0FP3MRTC1/ref=sr_1_2?dib=eyJ2IjoiMSJ9.-KVr1krMy2JcTiIRbEvJXL0A9JK6K__A85y5A3r1Pb8u6WfWkZ5Gve0Kpy3lpj0aoROlPEwkBM1PuwxSwKS2mHWA6V9nFRUKH80V63ZycwW6qCzP8qNr66kjEICZJbyj_Y9Ds-854SEj43h-bD96Cwc0y4UxOv6Y25FqTmwhzvVRdD8GhwB1zInUVu61aQyGhfuzH4hAyA60kQp3iPDxAe8F9ggkYvMYH2mcimFHCKk.RiWyQViXxZb5G7_0jg511TueP-SFutm7msEesFDgUHI&dib_tag=se&keywords=B760+DDR4+micro+ATX+motherboard&qid=1795973191&sr=8-2",
+          "inStock": true
+        }
+      }
+    },
+    "B760 DDR4 ATX motherboard": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:37:05.246Z",
+        "listing": null
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:37:07.901Z",
+        "listing": {
+          "title": "GIGABYTE B760 GAMING X DDR4 GEN5 ATX Motherboard MB6761",
+          "price": 178.2,
+          "url": "https://www.amazon.com/GIGABYTE-B760-GAMING-GEN5-Motherboard/dp/B0FBLS93BQ/ref=sr_1_4?dib=eyJ2IjoiMSJ9.IMvsvGKL74qV-qAv3R4iO9DEswpievQdwnbLVZcu9576_ogsAxDEzgDXzj4elWl8RiS-K7EH3zawwxaTOuJxrmeTCzcfjp4BR6f7UxB-2KdPc7hhN2XY0AUVYkUBAJKNWU21x_6w2a-l-AUXfxmc-fQw8K0gK4lZ3zlfpFH4NRE1meFPzylUQ2Rh0Nvel9zQlVfevAn2meDtxBpAmL9YTUsnDGotZsI0fsRB5SdRc2g.mkQhza-CWYuD4miH0HHBKfuYTlVt0KC6xKdZc4gbOVI&dib_tag=se&keywords=B760+DDR4+ATX+motherboard&qid=1795973826&sr=8-4",
+          "inStock": true
+        }
+      }
+    },
+    "16GB DDR4 3200 desktop memory": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:26:40.522Z",
+        "listing": {
+          "title": "PNY - Performance 16GB (1x16GB) DDR4 RAM 3200MHz (PC4-25600) - CL22, 1.2V - Desktop Memory - MD16GSD43200-TB - Black",
+          "price": 109.99,
+          "url": "https://www.bestbuy.com/product/pny-performance-16gb-1x16gb-ddr4-ram-3200mhz-pc4-25600-cl22-1-2v-desktop-memory-md16gsd43200-tb-black/JXF2C4XRWV/sku/6510778",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:26:52.676Z",
+        "listing": {
+          "title": "Timetec 16GB DDR4 3200MHz (PC4-3200AA) PC4-25600 UDIMM Desktop RAM – 288-Pin 1.2V CL22 Non-ECC Unbuffered DIMM Memory Module Upgrade",
+          "price": 103.99,
+          "url": "https://www.amazon.com/Timetec-3200MHz-PC4-25600-Gaming-Regular/dp/B07QQVPQVS/ref=sr_1_12?dib=eyJ2IjoiMSJ9.bEsNnZoCtDfBtn2khq4zp6Vsc7VThvIF6c3d4For1bq0gNxFvLkqqZbVPmJMXLsmTE6LbWObKrYaSUyA3qNS_Ok43KlWHZ-7iQ0yrpI0fmuK9UJ7MFm6iGa2B2yE9Cd4_4toJKn_lnnDVYBiHdUp6crvMSO9Jeks9nGumRhEFkBwfZXgPhkmeBiuwcisZy6PRd2yR7lk63HpDRkZ2XSQHWMelUNZVSEXlj29gpdECH0.FM0_do30coHOT1QCrAyovI_TkzR1Z7W6AsmczYEAep4&dib_tag=se&keywords=16GB+DDR4+3200+desktop+memory&qid=1795973211&sr=8-12",
+          "inStock": true
+        }
+      }
+    },
+    "16GB DDR5 6000 desktop memory": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:26:56.844Z",
+        "listing": {
+          "title": "G.SKILL - Flare X5 16GB 288-Pin PC RAM DDR5 6000 (PC5 48000) Desktop Memory Model F5-6000J3636F16GX1-FX5 - Black",
+          "price": 286.49,
+          "url": "https://www.bestbuy.com/product/g-skill-flare-x5-16gb-288-pin-pc-ram-ddr5-6000-pc5-48000-desktop-memory-model-f5-6000j3636f16gx1-fx5-black/J36V4SLWQY/sku/12139708",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:26:58.505Z",
+        "listing": {
+          "title": "CORSAIR Vengeance RGB RS DDR5 16GB (1 x 16GB) Up to 6000MHz AMD Intel RAM",
+          "price": 229.99,
+          "url": "https://www.amazon.com/CORSAIR-Vengeance-6000MHz-Compatible-CMG16GX5M1D6000Z38W/dp/B0HJ5VRF7D/ref=sr_1_8?dib=eyJ2IjoiMSJ9.vV-9lUxKZuCzHEunN01-z47kxH_6KsY5XVKJlazt5FJGI_Hn116gtfJ1kt2pmGB2oXl9FKIoAoP2yiCdQNsBgz2WoV8L_zcRYI_FBINuoZtBR-jSA_Vt2DvuHR9T4h7ohjOCGRB6H0ELZXCBaHQ3Oea54v7AJ31ItXt1cZKaJYU2pRzsqEz9L9ax9KEKjjOShOmn8lp0Cdg5i42OpX7xQPweKsfJPXv8T8Yo6THj1oY.a121HOVY26sX_y3ApTfd-DkCdJTrjklNMajMDy5f41Y&dib_tag=se&keywords=16GB+DDR5+6000+desktop+memory&qid=1795973217&sr=8-8",
+          "inStock": true
+        }
+      }
+    },
+    "32GB DDR4 3200 desktop memory": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:27:01.246Z",
+        "listing": {
+          "title": "PUSKILL - DDR4 32GB Kit (2x16GB) 3200MHz Desktop Memory, CL16-18-18-42, 1.35V, Gaming RAM Compatible with Intel & AMD",
+          "price": 201.99,
+          "url": "https://www.bestbuy.com/product/puskill-ddr4-32gb-kit-2x16gb-3200mhz-desktop-memory-cl16-18-18-42-1-35v-gaming-ram-compatible-with-intel-amd/JXT9TPXT35/sku/13175085",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:27:02.911Z",
+        "listing": {
+          "title": "PUSKILL 32GB DDR4 3200MHz RAM (2x16GB) UDIMM CL16 White",
+          "price": 180.47,
+          "url": "https://www.amazon.com/PUSKILL-Ultra-White-Aluminum-Heatsink-Dual-Channel/dp/B0H87C2J8Z/ref=sr_1_21?dib=eyJ2IjoiMSJ9.tw7-N2U1w1gwJjC2CkCPw7H5pJITjCIDrGHD8PJIDLo_ORam9QmmcvMMwWKVOgzc-77CNxQKTUXp_5BIVy6SK9xLjV77DgWVR0gc4-Y7qdgUgBWJFm8M0CZn3R4oBcA1ZVKFElliuy8lbEnL1DbhBf_HA87lWZgxrLizgFSMgEuEvBgwEgnfikepi2_xoYSjLa_Gbixj09LxIHfBaAk1RO5llolcVUGEEAUHlxfykQI.HFPEckG1bM7bRCRWo-tTsl8gYbUOTWY5JO1t0abuOe0&dib_tag=se&keywords=32GB+DDR4+3200+desktop+memory&qid=1795973221&sr=8-21",
+          "inStock": true
+        }
+      }
+    },
+    "32GB DDR5 6000 desktop memory": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:27:05.273Z",
+        "listing": {
+          "title": "CORSAIR - VENGEANCE 32GB (2x16GB) DDR5 6000MHz C36 UDIMM Desktop Memory - Black",
+          "price": 474.99,
+          "url": "https://www.bestbuy.com/product/corsair-vengeance-32gb-2x16gb-ddr5-6000mhz-c36-udimm-desktop-memory-black/J39QHTJQZH/sku/6562317",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:27:07.010Z",
+        "listing": {
+          "title": "Lexar Thor Z RGB DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL38 DRAM 288-Pin UDIMM",
+          "price": 469.99,
+          "url": "https://www.amazon.com/Lexar-2x16GB-6000MHz-288-Pin-UDIMM/dp/B0GSR1M4ZJ/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.fBqJXyvIsToJl8zPk4X3AljBBuyAYqv63Fal9XpVk879s76TxsqViOeRKcTHft9uwZ2ePyJp-yWYSIXcsn6EUGwBrW322pA3b5vboU4F9QrHBAK65RRy4YiMEHSoojsaJgwnliipdu_yM3--TcVo69lXuAuf1EDSa4wjT9txwsrPpCMHFosXDlxxU4gV0tQnFc3pemo_CVj4gwoTBDuy57P5gY2ODNpQUQXVy7TOlIU.m_ig6ycApwKcW6oRslhBdsaH-M9pTiyQkAZLO5-bMYc&dib_tag=se&keywords=32GB DDR5 6000 desktop memory&qid=1795973225&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+          "inStock": true
+        }
+      }
+    },
+    "500GB NVMe internal SSD": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:27:09.437Z",
+        "listing": {
+          "title": "Team Group - MP44L M.2 2280 500GB PCIe 4.0 x4 with NVMe 1.4 Internal Solid State Drive (SSD) TM8FPK500G0C101",
+          "price": 91.99,
+          "url": "https://www.bestbuy.com/product/team-group-mp44l-m-2-2280-500gb-pcie-4-0-x4-with-nvme-1-4-internal-solid-state-drive-ssd-tm8fpk500g0c101/J37P8XCVGX/sku/11058509",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:27:11.719Z",
+        "listing": {
+          "title": "TEAMGROUP NV5000 500GB SLC Cache NVMe PCIe Gen4x4 M.2 2280 Laptop, Desktop SSD Read/Write Speed up to 4500 / 1800MB/s TM8FGM500G0C101",
+          "price": 86.99,
+          "url": "https://www.amazon.com/TEAMGROUP-T8FED6004T0C108-SSD/dp/B0BY98B2ZQ/ref=sr_1_7_sspa?dib=eyJ2IjoiMSJ9.7D6N0hTqi5yyCEv9wXUL2R-y4KFBSTm-PFcfJZD0Kd_bbT06Q3gCWwk9zlFTNv8aCYTx5i4JN9JKclqNyRknJAmq-so0BXP1LrKwGGCjbvuRhSIt3nojkfqtY72ApF8P9Yj0dRm30cDCq95n66fh4ioLux-wxGPXMJgn8KL7NUWo5JVA8Pr-G5svYi2BrGzmh8JsbjHjvrXeDj3gcW0iA7SucC3l8HxSyD2-CN7DLGA.zo6ysClbW9nljnw8G7mKSmvtsZIZS6AqVuB8PjQJ3kw&dib_tag=se&keywords=500GB NVMe internal SSD&qid=1795973229&sr=8-7-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1",
+          "inStock": true
+        }
+      }
+    },
+    "1TB NVMe internal SSD": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:27:14.898Z",
+        "listing": {
+          "title": "KingSpec - XF 1TB M.2 2280 NVMe PCIe 4.0 x4 Internal SSD, XF-1TB-2280",
+          "price": 150,
+          "url": "https://www.bestbuy.com/product/kingspec-xf-1tb-m-2-2280-nvme-pcie-4-0-x4-internal-ssd-xf-1tb-2280/CZ6KG3YGKZ/sku/13294048",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:37:09.512Z",
+        "listing": {
+          "title": "SIX NVME M.2 SSD PCIe 4.0-1TB m.2 2280 ssd, Read UP to 7350MB/s 1TB for Gaming PS5 Memory Storage Expansion with Heatsink, Internal Solid State Hard Drive PCIe gen 4x4 Nvme for Laptop Desktop pc",
+          "price": 148.74,
+          "url": "https://www.amazon.com/SIX-SSD-Expansion-Heatsink-Internal/dp/B0FGP7W3NJ/ref=sr_1_3?dib=eyJ2IjoiMSJ9.sYaNNwjyDRjfJCLoHKAgHStyLOw8KPxcW6GAY0q5OH742_SRE3JIBcoFhT6yl-SFSFvEWowmZwG2slOROLIn5qV68VgkgiuTC5MPB4Bzn77UXaYXskWeXBggUHzxm4VmzzWJm_MBnbx_owrlQr207uEeALvy80Djg7m92EH5kwtZsnKCGti3hgwct7mHyS-cYpbENO5OPwImp6cA4UJLZU78I160sGh8gB1vb1-PRkA.Te6grhblt-mE9uBOWRQyno6i9b6MfQEHJO564LE9cO8&dib_tag=se&keywords=1TB+NVMe+internal+SSD&qid=1795973827&sr=8-3",
+          "inStock": true
+        }
+      }
+    },
+    "2TB NVMe internal SSD": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:27:20.259Z",
+        "listing": {
+          "title": "HUADISK - 2TB M.2 2280 PCIe 4.0 NVMe SSD, 5000MB/s Read, 3D NAND, for PS5, PC & Laptops",
+          "price": 239.99,
+          "url": "https://www.bestbuy.com/product/huadisk-2tb-m-2-2280-pcie-4-0-nvme-ssd-5000mb-s-read-3d-nand-for-ps5-pc-laptops/JXT65SKQJ9/sku/13113001",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:37:11.307Z",
+        "listing": {
+          "title": "Crucial E100 2TB M.2 NVMe PCIe Gen4 Internal SSD, Up to 5,000MB/s, Laptop & Desktop Compatible - CT2000E100SSD8",
+          "price": 249.99,
+          "url": "https://www.amazon.com/Crucial-Internal-Laptop-Desktop-Compatible-PC/dp/B0DQSJZTZ5/ref=sr_1_20?dib=eyJ2IjoiMSJ9.twd4fk1A75cUMHsNvnyG8e0oCewtuBxiUZd696tuvwhbURstEBIPbCos_Rasqjj2gpUGN1M1KjLrfVZcynll4zbMURvU-eQSwdMT1rOhDCeXb-MIlPTj0jITipnLIpbxLDDjOjKJ1--7g7kXbje7YMFo49xrMEbq4IXimgF3_svzOLba47Rjb1AqK4ck1RYH8ZBG4hAXa5iVY1s3YeZLm6_Wt3AshoULMigQd4tMOsE.9rJkEnG89EwJ9PXgGa2xQwhV5Oe3TpsJ9WBAx7EwM-w&dib_tag=se&keywords=2TB+NVMe+internal+SSD&qid=1795973829&sr=8-20",
+          "inStock": true
+        }
+      }
+    },
+    "450W 80 Plus Bronze power supply": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:37:13.602Z",
+        "listing": null
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:37:15.093Z",
+        "listing": null
+      }
+    },
+    "550W 80 Plus Bronze power supply": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:27:32.498Z",
+        "listing": {
+          "title": "ASRock - Challenger CL-550B 550W 80 PLUS BRONZE Certified Non-Modular Power Supply, 5 Years Warranty",
+          "price": 43.49,
+          "url": "https://www.bestbuy.com/product/asrock-challenger-cl-550b-550w-80-plus-bronze-certified-non-modular-power-supply-5-years-warranty/C34K265H44/sku/11500564",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:27:35.641Z",
+        "listing": {
+          "title": "Power Supply 550W 80+ Bronze Certified PSU (ARESGAME, AGW550)",
+          "price": 39.99,
+          "url": "https://www.amazon.com/ARESGAME-Supply-80Plus-Bronze-Non-Modular/dp/B09Y826BQ4/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.FU-BUq0aZqVcpyPqOP4nq7b3_7vpYVfStvQ7HCWSLoI8FqhfbZ9FtJRMECOSqwEO1R66x-505dt--aaDo1zOINKfhcin3DKdUM-tUNVTmmh36CONqPgt36LbGmoAkyj8c7F8oa4QsE2SljRq_VgC_5Ckr3k1O5DVooCmgegCC2gbJGioV6kRrdHbAaU-0ueImU72_W9dVn5MweMBFMSOk4QYZyuCjmPm_9eS9wOpM4g.l7uzQoMx55KwPo9d5YqdvORcmBm9hXqrACe60urpeVY&dib_tag=se&keywords=550W 80 Plus Bronze power supply&qid=1795973254&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+          "inStock": true
+        }
+      }
+    },
+    "650W 80 Plus Bronze power supply": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:27:39.344Z",
+        "listing": {
+          "title": "ASRock - PRO Series PRO-650B 650 W ATX 3.1 Compatible 80 PLUS BRONZE Certified Power Supply",
+          "price": 43.49,
+          "url": "https://www.bestbuy.com/product/asrock-pro-series-pro-650b-650-w-atx-3-1-compatible-80-plus-bronze-certified-power-supply/C34FQFQSHZ/sku/11256490",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:27:43.009Z",
+        "listing": {
+          "title": "darkFlash 650W Power Supply, 80 PLUS Bronze ATX Non-Modular",
+          "price": 38.39,
+          "url": "https://www.amazon.com/darkFlash-EMT650-Certified-Capacitors-Protections/dp/B0FQJN1HSS/ref=sr_1_7_sspa?dib=eyJ2IjoiMSJ9.99H5k5YMLfM__5p28Fa7AZ5IhNdXFR8AasDlv-MgsyR-bZfsWYDOqisMoBc64y0MKhLXcAw207u8CN2mtIVBmq0A22G9dsVsLDJEpSvAxhGF4t_dDDDrmKNgm7EL1YQ5sRxhhMfWPQveuo0O3hhvpk6rV4kOyYgZtbF1ik_t3tkVb_WJ06rlINADzMlrSKrMWDKYAAAGAKWxgMgEG0Qsi2KdSIu1upjN_cppxppxS8E.HtR0xytNKgQri_hFuR4HFo45rW7kJrY0_LG0n7Vt6mg&dib_tag=se&keywords=650W 80 Plus Bronze power supply&qid=1795973261&sr=8-7-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1",
+          "inStock": true
+        }
+      }
+    },
+    "750W 80 Plus Gold power supply": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:27:45.650Z",
+        "listing": {
+          "title": "ASRock - PRO Series PRO-750G 750 W ATX 3.1 Compatible 80 PLUS GOLD Certified Power Supply",
+          "price": 53.99,
+          "url": "https://www.bestbuy.com/product/asrock-pro-series-pro-750g-750-w-atx-3-1-compatible-80-plus-gold-certified-power-supply/C34FQFQS35/sku/11500587",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:27:47.637Z",
+        "listing": {
+          "title": "ASRock PRO 750G Power Supply - 750W 80 Plus Gold Certified, ATX 3.1 & PCIe 5.1 Ready, Native 12V-2x6 Connector, 120mm Low-Noise Fan, 3-Year Warranty",
+          "price": 49.99,
+          "url": "https://www.amazon.com/ASRock-PRO-750G-Power-Supply/dp/B0FST7CYPC/ref=sr_1_3?dib=eyJ2IjoiMSJ9.TgbSlEgC9HJNnJB1cHRsgC7_ei-dDRiLI3fZbERTqz813ysxdhsudKBEloBd3ktJ-tKc45M-YcmgycaUr_adkT4W63G5A18fgn2GJ4GF4bIQjERHFJRmAZdlv9jSypiTSc5HDb-ZF6M2VCPP2m5Ins8e0mAuJ8V6hkl3FyohxXuFoHRlKQpOUGqOVNQW8JqY3yQXS7bzHv2vP5o9M6QuWMsukrOpbHGiWuKE0FoMYXU.DRhhhbLVoLtEN7MZFhfNxpOGtcxr_fF5p88bBh8aMPk&dib_tag=se&keywords=750W+80+Plus+Gold+power+supply&qid=1795973266&sr=8-3",
+          "inStock": true
+        }
+      }
+    },
+    "850W 80 Plus Gold power supply": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:27:50.157Z",
+        "listing": {
+          "title": "Thermaltake - GF1 (2024) 850W 80 PLUS Gold Fully Modular Power Supply - Black",
+          "price": 74.99,
+          "url": "https://www.bestbuy.com/product/thermaltake-gf1-2024-850w-80-plus-gold-fully-modular-power-supply-black/J39ZPC9ZLF/sku/6574591",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:27:51.847Z",
+        "listing": {
+          "title": "ASRock PRO 850G Power Supply - 850W 80 Plus Gold Certified, ATX 3.1 & PCIe 5.1 Ready, Native 12V-2x6 Connector, 120mm Low-Noise Fan, 3-Year Warranty",
+          "price": 54.99,
+          "url": "https://www.amazon.com/ASRock-PRO-850G-Power-Supply/dp/B0FSTHTLZT/ref=sr_1_6?dib=eyJ2IjoiMSJ9.hZbkUcEHhdGFtTlFBIH6gQm5O4IG4MWygrtrTrzbDYiu3NjuN2IUasoUaxr_jzfwA5azbew9qdrudcLzOWMiRU3jlrVIaFuIwF-LkZ3oRleiynUto_2Su80nqTKcI_bpgazBEuMDmFSJ1scvLLB8_C4gZDe3yPoiYVKSW8MGbsmJM1eTHcPgt8bCfpYA4mCuED0FBuFGYbQ9oIAgVJn-WnnaGRfx7VCVHiZANk-_RhU.4gCVHyyDgCHjsKO8GQBQHNJm42AU6o76NwC-F-1sw-c&dib_tag=se&keywords=850W+80+Plus+Gold+power+supply&qid=1795973270&sr=8-6",
+          "inStock": true
+        }
+      }
+    },
+    "Thermalright Peerless Assassin 120 SE": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:28:01.124Z",
+        "listing": {
+          "title": "Thermalright - Peerless Assassin 120 SE ARGB CPU Air Cooler, Dual TL-C12C-S PWM Fan, for AMD AM4/AM5/Intel LGA1700/115X/1155/1200/1851 - Black",
+          "price": 65.1,
+          "url": "https://www.bestbuy.com/product/thermalright-peerless-assassin-120-se-argb-cpu-air-cooler-dual-tl-c12c-s-pwm-fan-for-amd-am4-am5-intel-lga1700-115x-1155-1200-1851-black/J3LPXZY87H/sku/13159915",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:28:02.810Z",
+        "listing": {
+          "title": "Peerless Assassin 120 SE Extrem CPU Air Cooler with 6 Heat Pipes, Dual PWM Fans, AGHP heatpipe Technology, 154mm High Cooling, for AM5/AM4, Intel LGA1851/1700/1150/1151/1155/1156/1200",
+          "price": 30.32,
+          "url": "https://www.amazon.com/Thermalright-Peerless-Assassin-heatpipe-Technology/dp/B0FQ5MF5D5/ref=sr_1_6?dib=eyJ2IjoiMSJ9.BHbcz89PZi9fTDtIlwkTrx67j_KIBjYFqZP9m_rp-_SMjnw-unFB4m5LnCoArfdssmiTOBvM_b4QHGuN_CShBXx6b9a4mPlxyrJwWX0Rcq9n6-h_2nBN8qRLHS2VHY-68Q4AL9u__eFw29Hz7SvAm1gH7tnTzup_2qsefUeDCPAunHQMqwFPpcqI4Np4OT4kf8eOTvUmNytJh7fh2mty_Tp9n2oIfmBs9uSw6fXwsB8.fYTrV0Toc_na1E-06sbpbvxRWY2xCxl7NNwi3VafZGg&dib_tag=se&keywords=Thermalright+Peerless+Assassin+120+SE&qid=1795973281&sr=8-6",
+          "inStock": true
+        }
+      }
+    },
+    "micro ATX PC case": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:28:05.696Z",
+        "listing": {
+          "title": "Fractal Design - Core 1100, Black, Micro ATX, Mini Tower PC Case - Black",
+          "price": 37.49,
+          "url": "https://www.bestbuy.com/product/fractal-design-core-1100-black-micro-atx-mini-tower-pc-case-black/J3L5HQRKJR/sku/6416712",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:28:08.994Z",
+        "listing": {
+          "title": "MATX Micro ATX Case, High Airflow Slim PC Case with 80mm Fan-Black",
+          "price": 29.99,
+          "url": "https://www.amazon.com/TGDGAMER-MATX-Micro-Airflow-Fan-Black/dp/B0CHPRKW18/ref=sr_1_16?dib=eyJ2IjoiMSJ9.Hd18gNjvsykb5KL9BHb6EuOGvV2gbcmTFF_PR3jthaQuGWNpAHf8UInHLONEmVXBPXDRrPIDP2vY_BExihpM032qgo4xZlLvplyI1LawnWuTZnnq5y-yWBuF15VW3k1eIFPiUm_AvaUeJOhKs86uxiD-7Jgz5aRB1HCBoaxZRLRgNgPy5lSiq78hQjMkLQIgAWtvjuIlEOkD_OUT-2wIjTkY6sbpSYj2_00ITKH_IRU.N3PZ92dg_DOz7Unbb51FfYgUV4TCEoVlcmaMygHWogY&dib_tag=se&keywords=micro+ATX+PC+case&qid=1795973286&sr=8-16",
+          "inStock": true
+        }
+      }
+    },
+    "mid tower ATX PC case": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:28:12.568Z",
+        "listing": {
+          "title": "DIYPC - DIY-V3-ATX Black USB3.0 ATX Mid Tower Computer Case w/ 1 x 120mm Fan x Rear (Pre-Installed) - Black",
+          "price": 38.99,
+          "url": "https://www.bestbuy.com/product/diypc-diy-v3-atx-black-usb3-0-atx-mid-tower-computer-case-w-1-x-120mm-fan-x-rear-pre-installed-black/BGV849FK95/sku/13165080",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:28:15.303Z",
+        "listing": {
+          "title": "Thermaltake Versa H21 SPCC ATX Mid Tower Computer Chassis CA-1B2-00M1NN-00,Black",
+          "price": 49.99,
+          "url": "https://www.amazon.com/Thermaltake-Versa-Computer-Chassis-CA-1B2-00M1NN-00/dp/B00J0NZ3Q4/ref=sr_1_18?dib=eyJ2IjoiMSJ9.9n_d6FXfbp8oRhEGR4jHB1nIV0r2M1xynB3E1P1Nvz8uVxBrtZP9oqWxi58yuBcffSADLDoEqYZHNOtft2nacxroabWOx85qNEWEOX_kdBRJn0d9luG7TJULTlcKN141bdq45diq7sEDqOBRm60fNtsdTkPPrecGkWbQzjItoQSBcHmEK9X-CQabTzxDOj9xzZhICyo4AHZjOSohytCoaGoWjkT_6FmElpMYF5TRAoo.rmgaRJK8ViR_ODDu1GX8-7rYine11QhF7YQjcG4KCBg&dib_tag=se&keywords=mid+tower+ATX+PC+case&qid=1795973293&sr=8-18",
+          "inStock": true
+        }
+      }
+    },
+    "1000W 80 Plus Gold power supply": {
+      "bestbuy": {
+        "checkedAt": "2026-11-29T17:37:18.266Z",
+        "listing": {
+          "title": "ASRock - PRO PRO-1000G 1000 W ATX 3.1 80 PLUS GOLD Certified non-modular Power Supplies",
+          "price": 75.99,
+          "url": "https://www.bestbuy.com/product/asrock-pro-pro-1000g-1000-w-atx-3-1-80-plus-gold-certified-non-modular-power-supplies/C34FQFQK23/sku/13333819",
+          "inStock": true
+        }
+      },
+      "amazon": {
+        "checkedAt": "2026-11-29T17:37:19.462Z",
+        "listing": {
+          "title": "1000W Power Supply 80+ Gold Full Modular PSU, ATX 3.0 & PCIE 5.0, ES1000",
+          "price": 79.99,
+          "url": "https://www.amazon.com/Pystar-1000W-Supply-Modular-ES1000/dp/B096KCD9LD/ref=sr_1_17_sspa?dib=eyJ2IjoiMSJ9.wziVIoNyHnpv67l6vdrGBw6n2HLvnJdEQ_0LXbH0Fp0p7bGBu4T0gdcVZ5o4qs1VulWhqCeYOyW7atei5U_lGMfmYkUZ94ZFLq3_vCTTCxSj1S6UGTbbahSUae72QyOCQKh4-eZDLZQu_QMBTyX9UqeHaxDR1TpNaP0-_Lwigib0Ycg-vDvRMDHZZunzD4GJw9028hPIsWsjUVi0DVqD3n2cCAHV6MtKFeljvv2g4Pg.s2VmHOaPKp3R2TSNfYoa-THs7PfKP4Vd_Oa6Wcyp63o&dib_tag=se&keywords=1000W 80 Plus Gold power supply&qid=1795973838&sr=8-17-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1",
+          "inStock": true
+        }
+      }
+    }
+  }
+}
