@@ -6,10 +6,14 @@ type WordmarkHeroProps = {
   className?: string;
   /** Extra content pinned above the centred column, e.g. the home link. */
   top?: React.ReactNode;
+  /** Absolutely positioned layer behind the wordmark, e.g. the photo mosaic. */
+  backdrop?: React.ReactNode;
+  /** Extra classes for the wordmark, e.g. to soften it over photos. */
+  wordmarkClassName?: string;
 } & Pick<React.HTMLAttributes<HTMLElement>, "aria-labelledby" | "aria-label" | "role">;
 
-/** Orange hero with the oversized NEXTPC wordmark behind centred content. */
-export function WordmarkHero({ children, className, top, ...rest }: WordmarkHeroProps) {
+/** Hero with the oversized NEXTPC wordmark behind centred content. */
+export function WordmarkHero({ children, className, top, backdrop, wordmarkClassName, ...rest }: WordmarkHeroProps) {
   return (
     <section
       {...rest}
@@ -18,7 +22,8 @@ export function WordmarkHero({ children, className, top, ...rest }: WordmarkHero
         className,
       )}
     >
-      <Wordmark className="top-1/2 -translate-y-1/2" />
+      {backdrop}
+      <Wordmark className={cn("top-1/2 -translate-y-1/2", wordmarkClassName)} />
       {top && (
         <div className="absolute inset-x-0 top-0 z-20">
           <div className="mx-auto w-full max-w-6xl px-6 pt-6">{top}</div>

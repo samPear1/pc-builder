@@ -48,3 +48,7 @@ To fill or refresh the snapshot:
 The free plan only allows 20% of its credits per hour, so the first run stops partway. Run `npm run prices` again an hour later and it picks up where it left off. `npm run prices -- --all` re-checks everything.
 
 Title matching rules for each part live in `lib/hardware.ts`; parts with no snapshot entry show "Price comparison coming soon".
+
+## Photo credits
+
+The 52 part photos in `public/parts/` are from [Unsplash](https://unsplash.com) under the Unsplash License, by Aakash Malik, Albert Stoynov, Alexandre Debiève, Andrey Matveev, Andy Holmes, Anne Nygård, Bartosz Kwitkowski, Bermix Studio, Bhautik Patel, Brecht Corbeel, Brian Kostiuk, Devan Morgan, Đào Hiếu, He Junhui, Hudson McNamara, Igor Omilaev, James Tilden, Jonathan Borba, KC Shum, Kedibone Isaac Makhumisane, Liam Briese, Manuel, Michael Dziedzic, Nathan Anderson, Olivier Collet, Petr Urbanek, Rafael Pol, Roman Spiridonov, sdl sanjaya, Slejven Djurakovic, Tai Bui, Umberto and William Warby.

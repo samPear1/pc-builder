@@ -18,7 +18,7 @@ export default function NotFound() {
           >
             We couldn&apos;t find that game
           </h1>
-          <p className="mt-6 max-w-xl text-lg text-balance text-muted-foreground">
+          <p className="mt-6 max-w-xl text-lg font-medium text-balance">
             It may not be available on the Steam store. Try another search.
           </p>
           <GameSearch size="lg" className="mt-10 text-left" />

@@ -19,7 +19,7 @@ export default function GameError({ retry }: { error: unknown; retry: () => void
           >
             Steam isn&apos;t responding
           </h1>
-          <p className="mt-6 max-w-xl text-lg text-balance text-muted-foreground">
+          <p className="mt-6 max-w-xl text-lg font-medium text-balance">
             We couldn&apos;t load this game&apos;s details right now. Please try again in a moment.
           </p>
           <button

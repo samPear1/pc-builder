@@ -8,13 +8,13 @@ export function Wordmark({ className }: { className?: string }) {
     <div
       aria-hidden
       className={cn(
-        "pointer-events-none absolute inset-x-0 flex select-none justify-center overflow-hidden",
+        "pointer-events-none absolute inset-x-0 flex select-none justify-center overflow-hidden text-wordmark",
         className,
       )}
     >
       {/* pr-[0.1em] offsets the advance the negative tracking removes after the
           last letter, so the ink is centred and bleeds evenly on both sides. */}
-      <span className="font-display pr-[0.1em] text-[30vw] leading-[0.85] font-bold tracking-[-0.1em] whitespace-nowrap text-wordmark">
+      <span className="font-display pr-[0.1em] text-[30vw] leading-[0.85] font-bold tracking-[-0.1em] whitespace-nowrap">
         {LETTERS.map((letter, index) => (
           <span
             key={index}

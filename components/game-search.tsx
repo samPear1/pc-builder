@@ -32,9 +32,11 @@ type GameSearchProps = {
   size?: "sm" | "lg";
   className?: string;
   autoFocus?: boolean;
+  /** Shown in the dropdown when the search is focused but nothing is typed yet. */
+  intro?: React.ReactNode;
 };
 
-export function GameSearch({ size = "lg", className, autoFocus }: GameSearchProps) {
+export function GameSearch({ size = "lg", className, autoFocus, intro }: GameSearchProps) {
   const router = useRouter();
   const id = useId();
   const inputId = `${id}-input`;
@@ -59,6 +61,7 @@ export function GameSearch({ size = "lg", className, autoFocus }: GameSearchProp
   const settled = hasQuery && Boolean(key) && !isValidating && (data || error);
   const showEmpty = settled && results.length === 0;
   const expanded = open && (results.length > 0 || Boolean(showEmpty));
+  const showIntro = open && Boolean(intro) && !hasQuery;
   const active = activeIndex < results.length ? activeIndex : -1;
 
   // Close the list when clicking anywhere outside the search.
@@ -123,8 +126,8 @@ export function GameSearch({ size = "lg", className, autoFocus }: GameSearchProp
       </label>
       <div
         className={cn(
-          "flex items-center gap-3 rounded-full border border-foreground/10 bg-white text-foreground transition-[border-color,box-shadow]",
-          "focus-within:border-primary focus-within:ring-4 focus-within:ring-primary/15",
+          "light-surface flex items-center gap-3 rounded-full border border-foreground/10 bg-white text-foreground transition-[border-color,box-shadow]",
+          "focus-within:border-white focus-within:ring-4 focus-within:ring-primary/60",
           lg ? "h-16 px-6 text-lg" : "h-11 px-4 text-sm",
         )}
       >
@@ -165,11 +168,17 @@ export function GameSearch({ size = "lg", className, autoFocus }: GameSearchProp
 
       <div
         className={cn(
-          "absolute inset-x-0 top-full z-50 mt-2 overflow-hidden rounded-2xl border bg-popover text-popover-foreground shadow-xl shadow-black/5",
-          !expanded && "hidden",
+          "light-surface absolute inset-x-0 top-full z-50 mt-2 overflow-hidden rounded-2xl border bg-popover text-popover-foreground shadow-xl shadow-black/40",
+          !expanded && !showIntro && "hidden",
         )}
       >
-        <ul id={listId} role="listbox" aria-label="Steam games" className="max-h-96 overflow-y-auto p-1.5">
+        {showIntro && intro}
+        <ul
+          id={listId}
+          role="listbox"
+          aria-label="Steam games"
+          className={cn("max-h-96 overflow-y-auto p-1.5", results.length === 0 && "hidden")}
+        >
           {results.map((game, index) => (
             <li
               key={game.id}

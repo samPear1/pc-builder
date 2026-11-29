@@ -2,27 +2,36 @@
 
 :root {
   --radius: 0.75rem;
-  /* Ember orange page, near-black ink, white surfaces for inputs. */
-  --background: oklch(0.66 0.21 38);
-  --foreground: oklch(0.16 0 0);
-  --card: oklch(0.66 0.21 38);
-  --card-foreground: oklch(0.16 0 0);
+  /* Black page, white ink, brand orange for the wordmark and actions. */
+  --background: oklch(0 0 0);
+  --foreground: oklch(1 0 0);
+  --card: oklch(0.17 0 0);
+  --card-foreground: oklch(1 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.16 0 0);
-  --primary: oklch(0.16 0 0);
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.71 0.185 42);
-  --secondary-foreground: oklch(0.16 0 0);
-  --muted: oklch(0.71 0.185 42);
-  --muted-foreground: oklch(0.29 0.07 38);
-  --accent: oklch(0.71 0.185 42);
+  --primary: oklch(0.68 0.215 40);
+  --primary-foreground: oklch(0.16 0 0);
+  --secondary: oklch(0.22 0 0);
+  --secondary-foreground: oklch(1 0 0);
+  --muted: oklch(0.22 0 0);
+  --muted-foreground: oklch(0.72 0 0);
+  --accent: oklch(0.68 0.215 40);
   --accent-foreground: oklch(0.16 0 0);
-  --destructive: oklch(0.45 0.18 27);
-  --border: oklch(0.16 0 0 / 0.16);
-  --input: oklch(0.16 0 0 / 0.16);
+  --destructive: oklch(0.68 0.2 27);
+  --border: oklch(1 0 0 / 0.16);
+  --input: oklch(1 0 0 / 0.16);
+  --ring: oklch(0.68 0.215 40);
+  /* The oversized NEXTPC wordmark. */
+  --wordmark: oklch(0.68 0.215 40);
+}
+
+/* White panels (search, dropdown, price cards) flip the ink back to dark. */
+.light-surface {
+  --foreground: oklch(0.16 0 0);
+  --muted-foreground: oklch(0.45 0 0);
+  --secondary: oklch(0.95 0 0);
+  --border: oklch(0.16 0 0 / 0.12);
   --ring: oklch(0.16 0 0);
-  /* Tone-on-tone ember for the oversized wordmark. */
-  --wordmark: oklch(0.605 0.215 36);
 }
 
 @theme inline {
@@ -61,7 +70,7 @@
   }
 
   html {
-    color-scheme: light;
+    color-scheme: dark;
   }
 
   body {

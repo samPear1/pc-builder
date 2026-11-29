@@ -23,7 +23,7 @@ function Shell({ children, solid }: { children: React.ReactNode; solid?: boolean
       className={cn(
         "flex min-h-24 flex-col justify-center gap-1 rounded-xl px-5 py-4",
         solid
-          ? "bg-white text-foreground"
+          ? "bg-white text-neutral-950"
           : "border border-dashed border-foreground/25 bg-white/10",
       )}
     >
@@ -55,7 +55,7 @@ function PriceValue({ part, prices }: SlotProps) {
       const { best, others } = price;
       return (
         <Shell solid>
-          <p className="text-sm font-medium text-muted-foreground">Lowest price</p>
+          <p className="text-sm font-medium text-neutral-600">Lowest price</p>
           <p className="text-2xl font-semibold tracking-tight tabular-nums">
             {formatUsd(best.price)}
           </p>
@@ -64,21 +64,21 @@ function PriceValue({ part, prices }: SlotProps) {
             target="_blank"
             rel="noopener noreferrer"
             title={best.title}
-            className="inline-flex items-center gap-1 self-start rounded text-sm font-medium underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="inline-flex items-center gap-1 self-start rounded text-sm font-medium underline decoration-neutral-950/30 underline-offset-4 hover:decoration-neutral-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
           >
             at {best.retailerName}
             <ArrowUpRight aria-hidden className="size-3.5" />
             <span className="sr-only">(opens in a new tab)</span>
           </a>
           {others.length > 0 && (
-            <p className="text-xs text-muted-foreground">
+            <p className="text-xs text-neutral-600">
               Also{" "}
               {others
                 .map((offer) => `${formatUsd(offer.price)} at ${offer.retailerName}`)
                 .join(", ")}
             </p>
           )}
-          <p className="text-xs text-muted-foreground">Checked {best.checkedOn}</p>
+          <p className="text-xs text-neutral-600">Checked {best.checkedOn}</p>
         </Shell>
       );
     }
