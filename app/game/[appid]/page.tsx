@@ -25,9 +25,9 @@ export async function generateMetadata({
   const { appid } = await params;
   const appId = parseAppId(appid);
   const game = appId ? await getGameDetails(appId) : null;
-  if (!game) return { title: "Game not found · ForgeRig" };
+  if (!game) return { title: "Game not found · nextPC" };
   return {
-    title: `Best PC build for ${game.name} · ForgeRig`,
+    title: `Best PC build for ${game.name} · nextPC`,
     description: `PC component recommendations for ${game.name}, matched to its official Steam system requirements.`,
   };
 }

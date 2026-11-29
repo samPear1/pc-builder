@@ -10,7 +10,7 @@ export function HomeLink() {
       <span className="flex size-8 items-center justify-center rounded-lg bg-primary">
         <Flame aria-hidden className="size-4.5 text-primary-foreground" />
       </span>
-      <span className="font-display text-lg font-semibold tracking-[-0.05em]">ForgeRig</span>
+      <span className="font-display text-lg font-semibold tracking-[-0.05em]">nextPC</span>
     </Link>
   );
 }

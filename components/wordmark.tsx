@@ -1,8 +1,8 @@
 import { cn } from "@/lib/utils";
 
-const LETTERS = "FORGERIG".split("");
+const LETTERS = "NEXTPC".split("");
 
-/** Oversized decorative "FORGERIG" that bleeds slightly off both sides of the screen. */
+/** Oversized decorative "NEXTPC" that bleeds slightly off both sides of the screen. */
 export function Wordmark({ className }: { className?: string }) {
   return (
     <div
@@ -12,9 +12,9 @@ export function Wordmark({ className }: { className?: string }) {
         className,
       )}
     >
-      {/* pr-[0.2em] offsets the advance the negative tracking removes after the
+      {/* pr-[0.1em] offsets the advance the negative tracking removes after the
           last letter, so the ink is centred and bleeds evenly on both sides. */}
-      <span className="font-display pr-[0.2em] text-[25vw] leading-[0.85] font-bold tracking-[-0.1em] whitespace-nowrap text-wordmark">
+      <span className="font-display pr-[0.1em] text-[30vw] leading-[0.85] font-bold tracking-[-0.1em] whitespace-nowrap text-wordmark">
         {LETTERS.map((letter, index) => (
           <span
             key={index}

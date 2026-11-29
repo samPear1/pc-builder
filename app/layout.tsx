@@ -20,7 +20,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "ForgeRig · PC builds for the games you play",
+  title: "nextPC · PC builds for the games you play",
   description:
     "Search any Steam game and get PC component recommendations matched to its system requirements.",
 };

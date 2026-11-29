@@ -8,7 +8,7 @@ type WordmarkHeroProps = {
   top?: React.ReactNode;
 } & Pick<React.HTMLAttributes<HTMLElement>, "aria-labelledby" | "aria-label" | "role">;
 
-/** Orange hero with the oversized FORGERIG wordmark behind centred content. */
+/** Orange hero with the oversized NEXTPC wordmark behind centred content. */
 export function WordmarkHero({ children, className, top, ...rest }: WordmarkHeroProps) {
   return (
     <section
