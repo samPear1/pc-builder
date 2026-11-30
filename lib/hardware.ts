@@ -1,4 +1,5 @@
 import type { Requirements } from "@/lib/steam";
+import { estimatePerformance, type GameDemand, type PerformanceEstimate } from "@/lib/performance";
 
 /* -------------------------------------------------------------------------- */
 /*  Public types                                                              */
@@ -49,6 +50,8 @@ export type Build = {
   target: string;
   summary: string;
   parts: Part[];
+  /** Estimated frame rates for this build in the game. */
+  performance: PerformanceEstimate;
 };
 
 /* -------------------------------------------------------------------------- */
@@ -263,6 +266,8 @@ type Gpu = {
   alternative?: string;
   vramGb: number;
   psuWatts: number;
+  /** Relative gaming performance, RTX 3050 = 100. */
+  score: number;
   search?: PriceSearch;
 };
 
@@ -274,6 +279,7 @@ const GPUS: Gpu[] = [
     level: 0,
     name: "Built-in graphics (no graphics card)",
     short: "built-in graphics",
+    score: 0,
     vramGb: 2,
     psuWatts: 450,
   },
@@ -282,6 +288,7 @@ const GPUS: Gpu[] = [
     name: "Intel Arc A380 6GB",
     search: { query: "Intel Arc A380", include: ["arc", "a380"], exclude: GPU_EXCLUDE },
     short: "Arc A380",
+    score: 60,
     alternative: "NVIDIA GeForce GTX 1650",
     vramGb: 6,
     psuWatts: 450,
@@ -291,6 +298,7 @@ const GPUS: Gpu[] = [
     name: "NVIDIA GeForce RTX 3050 8GB",
     search: { query: "GeForce RTX 3050 8GB", include: ["rtx", "3050", "8gb"], exclude: [...GPU_EXCLUDE, "ti", "6gb"] },
     short: "RTX 3050",
+    score: 100,
     alternative: "AMD Radeon RX 6600",
     vramGb: 8,
     psuWatts: 550,
@@ -300,6 +308,7 @@ const GPUS: Gpu[] = [
     name: "Intel Arc B570 10GB",
     search: { query: "Intel Arc B570", include: ["arc", "b570"], exclude: GPU_EXCLUDE },
     short: "Arc B570",
+    score: 150,
     alternative: "AMD Radeon RX 7600",
     vramGb: 10,
     psuWatts: 550,
@@ -309,6 +318,7 @@ const GPUS: Gpu[] = [
     name: "NVIDIA GeForce RTX 5060 8GB",
     search: { query: "GeForce RTX 5060 8GB", include: ["rtx", "5060", "8gb"], exclude: [...GPU_EXCLUDE, "ti"] },
     short: "RTX 5060",
+    score: 195,
     alternative: "Intel Arc B580 12GB",
     vramGb: 8,
     psuWatts: 650,
@@ -318,6 +328,7 @@ const GPUS: Gpu[] = [
     name: "NVIDIA GeForce RTX 5060 Ti 16GB",
     search: { query: "GeForce RTX 5060 Ti 16GB", include: ["rtx", "5060", "ti", "16gb"], exclude: GPU_EXCLUDE },
     short: "RTX 5060 Ti",
+    score: 230,
     alternative: "AMD Radeon RX 9060 XT 16GB",
     vramGb: 16,
     psuWatts: 650,
@@ -327,6 +338,7 @@ const GPUS: Gpu[] = [
     name: "NVIDIA GeForce RTX 5070 Ti 16GB",
     search: { query: "GeForce RTX 5070 Ti", include: ["rtx", "5070", "ti"], exclude: GPU_EXCLUDE },
     short: "RTX 5070 Ti",
+    score: 380,
     alternative: "AMD Radeon RX 9070 XT 16GB",
     vramGb: 16,
     psuWatts: 750,
@@ -336,6 +348,7 @@ const GPUS: Gpu[] = [
     name: "NVIDIA GeForce RTX 5080 16GB",
     search: { query: "GeForce RTX 5080", include: ["rtx", "5080"], exclude: [...GPU_EXCLUDE, "super"] },
     short: "RTX 5080",
+    score: 440,
     alternative: "AMD Radeon RX 7900 XTX 24GB",
     vramGb: 16,
     psuWatts: 850,
@@ -350,8 +363,12 @@ type Cpu = {
   platform: Platform;
   stockCooler: boolean;
   alternative?: string;
+  /** Relative gaming performance, Core i3-12100F = 100. */
+  score: number;
   /** Name of the integrated graphics, for APUs. */
   igpu?: string;
+  /** Integrated graphics performance on the graphics scale (RTX 3050 = 100). */
+  igpuScore?: number;
   search: PriceSearch;
 };
 
@@ -359,6 +376,7 @@ const CPU_I3: Cpu = {
   name: "Intel Core i3-12100F",
   search: { query: "Intel Core i3 12100F", include: ["12100f"] },
   short: "Core i3-12100F",
+  score: 100,
   platform: "LGA1700",
   stockCooler: true,
   alternative: "AMD Ryzen 5 5500",
@@ -367,6 +385,7 @@ const CPU_5600: Cpu = {
   name: "AMD Ryzen 5 5600",
   search: { query: "AMD Ryzen 5 5600", include: ["ryzen", "5600"] },
   short: "Ryzen 5 5600",
+  score: 105,
   platform: "AM4",
   stockCooler: true,
   alternative: "Intel Core i5-12400F",
@@ -375,6 +394,7 @@ const CPU_7600: Cpu = {
   name: "AMD Ryzen 5 7600",
   search: { query: "AMD Ryzen 5 7600", include: ["ryzen", "7600"] },
   short: "Ryzen 5 7600",
+  score: 135,
   platform: "AM5",
   stockCooler: true,
   alternative: "Intel Core i5-14400F",
@@ -383,6 +403,7 @@ const CPU_9800X3D: Cpu = {
   name: "AMD Ryzen 7 9800X3D",
   search: { query: "AMD Ryzen 7 9800X3D", include: ["9800x3d"] },
   short: "Ryzen 7 9800X3D",
+  score: 185,
   platform: "AM5",
   stockCooler: false,
   alternative: "AMD Ryzen 7 7800X3D",
@@ -391,19 +412,23 @@ const APU_5600G: Cpu = {
   name: "AMD Ryzen 5 5600G",
   search: { query: "AMD Ryzen 5 5600G", include: ["5600g"] },
   short: "Ryzen 5 5600G",
+  score: 90,
   platform: "AM4",
   stockCooler: true,
   alternative: "AMD Ryzen 5 5600GT",
   igpu: "Radeon Vega 7",
+  igpuScore: 30,
 };
 const APU_8600G: Cpu = {
   name: "AMD Ryzen 5 8600G",
   search: { query: "AMD Ryzen 5 8600G", include: ["8600g"] },
   short: "Ryzen 5 8600G",
+  score: 125,
   platform: "AM5",
   stockCooler: true,
   alternative: "AMD Ryzen 7 8700G",
   igpu: "Radeon 760M",
+  igpuScore: 55,
 };
 
 /** Chipset words used in retailer searches (the B760 board must be a DDR4 one). */
@@ -851,6 +876,20 @@ function summarize(parts: Part[], spec: TierSpec): string {
   return `${graphics.name.replace(/^(NVIDIA|Intel|AMD) (GeForce |Radeon )?/, "")} paired with a ${processor.name.replace(/^(AMD|Intel) /, "")}, ${ram} of ${ddr} and a ${ssd} NVMe SSD.`;
 }
 
+/** The scores the frame-rate estimate needs for the parts a spec picks. */
+function hardwareScore(spec: TierSpec) {
+  const { gpu } = pickGpu(spec);
+  const cpu = pickCpu(spec, gpu);
+  const integrated = gpu.level === 0;
+  return {
+    gpuName: integrated ? `built-in ${cpu.igpu}` : gpu.short,
+    gpuScore: integrated ? (cpu.igpuScore ?? 25) : gpu.score,
+    vramGb: integrated ? null : gpu.vramGb,
+    cpuName: cpu.short,
+    cpuScore: cpu.score,
+  };
+}
+
 /* -------------------------------------------------------------------------- */
 /*  Entry point                                                               */
 /* -------------------------------------------------------------------------- */
@@ -874,6 +913,14 @@ export function recommendBuilds(
   const recParts = buildParts(recommended, minimum);
   const headParts = buildParts(headroom, recommended);
 
+  const demand: GameDemand = {
+    gpuMinLevel: minimum.gpu.level,
+    gpuRecLevel: requirements.recommended ? recommended.gpu.level : null,
+    cpuRecLevel: recommended.cpu.level,
+    vramGb: recommended.vramGb,
+  };
+  const estimate = (spec: TierSpec) => estimatePerformance(demand, hardwareScore(spec));
+
   return [
     {
       tier: "minimum",
@@ -882,6 +929,7 @@ export function recommendBuilds(
       target: `Runs ${gameName} at its minimum settings for the lowest cost.`,
       summary: summarize(minParts, minimum),
       parts: minParts,
+      performance: estimate(minimum),
     },
     {
       tier: "recommended",
@@ -892,6 +940,7 @@ export function recommendBuilds(
         : `One step above ${gameName}'s minimum spec, since no recommended spec is listed.`,
       summary: summarize(recParts, recommended),
       parts: recParts,
+      performance: estimate(recommended),
     },
     {
       tier: "headroom",
@@ -900,6 +949,7 @@ export function recommendBuilds(
       target: `Extra headroom for higher settings and future updates to ${gameName}.`,
       summary: summarize(headParts, headroom),
       parts: headParts,
+      performance: estimate(headroom),
     },
   ];
 }

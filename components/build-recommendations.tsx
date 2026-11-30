@@ -6,6 +6,7 @@ import type { PriceMap } from "@/lib/pricing/types";
 import { cn } from "@/lib/utils";
 import { BuildSummary } from "@/components/build-summary";
 import { PartRow } from "@/components/part-row";
+import { PerformanceEstimate } from "@/components/performance-estimate";
 
 export function BuildRecommendations({
   builds,
@@ -86,6 +87,7 @@ export function BuildRecommendations({
         className="flex flex-col gap-6"
       >
         <BuildSummary build={build} prices={prices} />
+        <PerformanceEstimate estimate={build.performance} />
         <ul className="divide-y rounded-2xl border">
           {build.parts.map((part) => (
             <PartRow key={part.category} part={part} prices={prices} />
