@@ -2,27 +2,27 @@
   "results": {
     "Intel Arc A380": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:24:57.001Z",
+        "checkedAt": "2026-11-30T23:54:14.167Z",
         "listing": {
           "title": "ASRock - Intel Arc A380 Challenger ITX 6GB GDDR6 OC PCIe 4.0 Graphic Card - Black",
-          "price": 198.98,
-          "url": "https://www.bestbuy.com/product/asrock-intel-arc-a380-challenger-itx-6gb-gddr6-oc-pcie-4-0-graphic-card-black/C34K265CVQ/sku/12077677",
+          "price": 201.49,
+          "url": "https://www.bestbuy.com/product/asrock-intel-arc-a380-challenger-itx-6gb-gddr6-oc-pcie-4-0-graphic-card-black/C34K265CVQ/sku/12077476",
           "inStock": true
         }
       },
       "amazon": {
-        "checkedAt": "2026-11-29T17:24:58.422Z",
+        "checkedAt": "2026-11-30T23:54:16.052Z",
         "listing": {
           "title": "Intel Arc A380 Challenger ITX 6GB OC, 2250MHz GPU, 6GB GDDR6 96-bit, PCIe 4.0, Single Fan, 0dB Silent, DP 2.0, HDMI 2.0b",
           "price": 189.99,
-          "url": "https://www.amazon.com/ASRock-Challenger-2250MHz-96-bit-Single/dp/B0BFD8DSM3/ref=sr_1_1?dib=eyJ2IjoiMSJ9.OgMiQe9t8NuREvIQfatZ21_cKQGwQr3kHmW7t6aA7tmGHL5acQUJ4lMjjz2qcKKnYjr9V8FdkwlAMg7iNLvDsONht4tZi0P6FXz2eCumCV2SwpUuisEslBNsIJf5MuCS4P3BvuTIwzzQMUzu66KpUzpkenv4uipx6Qor0e3xEtRssVXd2VaAcZ0r5Rr30zd9-sr80jKK6O6cDuEBFvDWv3fbUbH8Vo7bEd4_uGV2obQ.nS0EhqS9p2JS4WV1VQImTlIvWXyRxeta6dq3koAwUag&dib_tag=se&keywords=Intel+Arc+A380&qid=1795973097&sr=8-1",
+          "url": "https://www.amazon.com/ASRock-Challenger-2250MHz-96-bit-Single/dp/B0BFD8DSM3/ref=sr_1_1?dib=eyJ2IjoiMSJ9.OSjJtQrosg40KiSdp9hyw8Ob4kWG97E0LxG1Uc8TXCXozPoCQoJyWi-1SB4HUQi4FThageAMNyRyo1jVg4hwPOza0Ol3wtrcwHqdGcZmpOEXgY6iG_6cmZWsnaJYAD9lorxXajURuijlq58nwOzTt0N6e6fZQIOfGLUmM10wHESFt8WVaOjroZ8K5iix-dGCuA_IIY32NNanNtRZMjwBRxb0wAdOjhewEIk260BQAcg.cqUwTCyU-tOMXeN34dOcYY3jAct_v5jKUdAmSHCraaU&dib_tag=se&keywords=Intel+Arc+A380&qid=1796082854&sr=8-1",
           "inStock": true
         }
       }
     },
     "GeForce RTX 3050 8GB": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:25:00.997Z",
+        "checkedAt": "2026-11-30T23:54:18.698Z",
         "listing": {
           "title": "MSI - NVIDIA RTX 3050 VENTUS 2X XS 8G OC - 8GB GDDR6 - PCI Express 4.0 - Graphics Card - Black",
           "price": 359.99,
@@ -31,28 +31,28 @@
         }
       },
       "amazon": {
-        "checkedAt": "2026-11-29T17:25:04.896Z",
+        "checkedAt": "2026-11-30T23:54:20.932Z",
         "listing": {
           "title": "Gaming GeForce RTX 3050 8GB GDRR6 Boost Clock: 1807 MHz 128-Bit HDMI/DP PCIe 4 Torx Twin Fans Ampere OC Graphics Card (RTX 3050 Ventus 2X XS 8G OC)",
           "price": 349.99,
-          "url": "https://www.amazon.com/MSI-RTX-3050-OC-Ventus/dp/B0CBL4YJT5/ref=sr_1_7?dib=eyJ2IjoiMSJ9.o_Apd2zNdvnTy9U8vDFootjXNCuAMS-Y_9JZm5-Ipaxs2HmqPTOux_pZBvIo7O6NeMb1oPIWZuVgTE99fLECI-XOcHJUpt8KYyAcixCVVxFh34V1W136fjbqQ5Q_Il6VyaNr1j_gqoFa9wVPNNI1WusriFxTk2uApHHaibNvctJPhvfjKBBHr6U6cDmRc3XrQr8vIgUal05Oje_2dq47tVV-UeIe7HBr7g_DKvV_9rE.thUJJXO5_feJiC9KLTimpzyH8pltEXUqYbjOOPSotqY&dib_tag=se&keywords=GeForce+RTX+3050+8GB&qid=1795973103&sr=8-7",
+          "url": "https://www.amazon.com/MSI-RTX-3050-OC-Ventus/dp/B0CBL4YJT5/ref=sr_1_9?dib=eyJ2IjoiMSJ9.iJG9kyo2zvJ5tAiBjRXgnHaKtn4BCiKVZRzKGpLxK1-UhWxFao5-brfvBvpSiPTSjWC9zI0yphhrsgsrWhabBD0i6ITbXHkgHizpE248IFnQgo-YBzxrtL9BDJMwvCUJUQQwTpUN4k6yuHeznGL1ezlsXLBqihxM_UE9NLPaCHRHEwrm7KcOQnNdKbe1RBIZrhm6sJ3t3ZQNGQfNAnqwJLM_Z9w1Eis-WhIbI84H9gk._WZwDBFG9ydZQR47PQ-fIv5H6kZTE7--ubibFegE79o&dib_tag=se&keywords=GeForce+RTX+3050+8GB&qid=1796082858&sr=8-9",
           "inStock": true
         }
       }
     },
     "Intel Arc B570": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:25:08.451Z",
+        "checkedAt": "2026-11-30T23:54:24.917Z",
         "listing": null
       },
       "amazon": {
-        "checkedAt": "2026-11-29T17:37:02.830Z",
+        "checkedAt": "2026-11-30T23:54:26.654Z",
         "listing": null
       }
     },
     "GeForce RTX 5060 8GB": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:25:12.244Z",
+        "checkedAt": "2026-11-30T23:54:30.215Z",
         "listing": {
           "title": "PNY - NVIDIA GeForce RTX 5060 Overclocked 8GB GDDR7 PCI Express 5.0 Graphics Card with Dual Fan - Black",
           "price": 449.99,
@@ -61,18 +61,18 @@
         }
       },
       "amazon": {
-        "checkedAt": "2026-11-29T17:25:13.727Z",
+        "checkedAt": "2026-11-30T23:54:33.045Z",
         "listing": {
           "title": "msi Gaming RTX 5060 8G Ventus 2X OC Graphics Card (8GB GDDR7,128-bit, Extreme Performance: 2535 MHz, DisplayPort x3 2.1a, HDMI 2.1b, NVIDIA Blackwell Architecture)",
           "price": 519.99,
-          "url": "https://www.amazon.com/Gaming-Graphics-128-bit-Extreme-Performance/dp/B0F4L94YZH/ref=sr_1_6?dib=eyJ2IjoiMSJ9.GcdYip-3cnKFwK6mK2yg1-8E4w28hSxXeLhp3Ic9shfWh3ZaAKZrzneVxG6tsEUlvcxC8MXKZYRCFm1yKn6SXkO1ztox14DIDjjqTY5QE65XtZwhyI5zNDGKMADg90CMmp8fnqNi1PO4_Uz86ZRu94tRY3i9_0lfRmFQR73sZm9dBSwfRxNoPMa5NaWJS_EpULg-uBxK_Uy4CAFOxWk0dU_9qW4KElrj_C39SA3QSXI.XMfscisy7WKoFNXSVRRy2jU6uFbL94VnoRhDovBpe8c&dib_tag=se&keywords=GeForce+RTX+5060+8GB&qid=1795973112&sr=8-6",
+          "url": "https://www.amazon.com/Gaming-Graphics-128-bit-Extreme-Performance/dp/B0F4L94YZH/ref=sr_1_7?dib=eyJ2IjoiMSJ9.x7c2TSkfKRtuXZrvGYGE9uVpQyoTy7cTWzzjCrbQpopMw07kn2W-OmoXN50-IXcpxnXBkUL4XcaEP8CpKGJwjE-n8Itmk8pSsCv4G5hVKNPj3j86MsJR1RHyR-q1O3uEmp8fnqNi1PO4_Uz86ZRu989aVRVNmfdliVVuhBE9ShttWxcZknAk7zrLwETXHnxTF372WkwvqOJfSNNr-1Zd-bSGPaJ6QstU6tJqQmd0Vmk.a_FT-rBtOhcAUOB--IjUxPxfX5RMcWhWBKsuAj1mQp0&dib_tag=se&keywords=GeForce+RTX+5060+8GB&qid=1796082870&sr=8-7",
           "inStock": true
         }
       }
     },
     "GeForce RTX 5060 Ti 16GB": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:25:17.071Z",
+        "checkedAt": "2026-11-30T23:54:35.339Z",
         "listing": {
           "title": "PNY - NVIDIA GeForce RTX 5060 Ti Overclocked 16GB GDDR7 PCI Express 5.0 Graphics Card with Dual Fan - Black",
           "price": 799.99,
@@ -81,18 +81,18 @@
         }
       },
       "amazon": {
-        "checkedAt": "2026-11-29T17:25:19.428Z",
+        "checkedAt": "2026-11-30T23:54:36.785Z",
         "listing": {
           "title": "Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition Gaming Graphics Card",
           "price": 799.99,
-          "url": "https://www.amazon.com/ASUS-GeForce-GDDR7-Gaming-Graphics/dp/B0F7WB6LSH/ref=sr_1_1?dib=eyJ2IjoiMSJ9.HCVB1lrfzFgYPBjVzQ-WAUcQd_kdIlR_IGoO5Ww_ydDVJREZNAXTqofoCxOuesbj-HGRph_PEMi6kxlon633C7SVd8EsepgetssYgd0-63n6esEq7eRBN7f1BO8gjnzHXtgNINIApt9-q33BLVsfGBWGI3sf57aZ792Ql-OoFNzohjciIlTogUYKUPjWtBHlJ3a17438Jl6aA8fRVJd8EIMEOWMfnYJn4XSrV9_Cndo.-1ouXoY_HEC-jtPKIPLo11JlC0Z1oz0mAYVC0SIKBjc&dib_tag=se&keywords=GeForce+RTX+5060+Ti+16GB&qid=1795973118&sr=8-1",
+          "url": "https://www.amazon.com/ASUS-GeForce-GDDR7-Gaming-Graphics/dp/B0F7WB6LSH/ref=sr_1_1?dib=eyJ2IjoiMSJ9.HCVB1lrfzFgYPBjVzQ-WAYgCBVZmRW72h9fuf_41ooE4YgTrgo0pP8ONrJxzBFmUXxaXI5dYoe74ACEEZq0PKpMqHvvaURfwX4p1KlYV-K6-Zzq-uCXZMojE5fg7lWmphuOIh4oTOZjJ2qyZoCbA_8pJXlaTdqqlbHGlJ1PoCC7BWnlB0sUQFUVW5YKNAIyxZeT8mU7-fVff6efUVfjb_PqYOAod9M6NVGFzFFQUTCA.20voxThjyEnpFJBm-kzUMkzsC5qm21B5D4P3BXbOvQw&dib_tag=se&keywords=GeForce+RTX+5060+Ti+16GB&qid=1796082874&sr=8-1",
           "inStock": true
         }
       }
     },
     "GeForce RTX 5070 Ti": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:25:23.279Z",
+        "checkedAt": "2026-11-30T23:54:40.123Z",
         "listing": {
           "title": "ASUS - PRIME NVIDIA GeForce RTX 5070 Ti 16GB GDDR7 PCI Express 5.0 Graphics Card - Black",
           "price": 1199.99,
@@ -101,38 +101,38 @@
         }
       },
       "amazon": {
-        "checkedAt": "2026-11-29T17:25:25.354Z",
+        "checkedAt": "2026-11-30T23:54:42.244Z",
         "listing": {
-          "title": "Gaming RTX 5070 Ti 16G Ventus 3X PZ OC Black Graphics Card (16GB GDDR7, 256-bit, Extreme Performance: 2482 MHz, DisplayPort x 3 2.1a, HDMI 2.1b, NVIDIA Blackwell Architecture)",
-          "price": 1619.99,
-          "url": "https://www.amazon.com/msi-Graphics-256-bit-Extreme-Performance/dp/B0G4RB6NNH/ref=sr_1_12?dib=eyJ2IjoiMSJ9.Sgicn3nGbIJ9TIENt-FYIfood1gU8zHVmmDrTk-EaNn-x2FW-Fp6oeXUJy65cMqHQiba185S4nhr87__WahKTmkfSwCip1pe77OB4hC1xfytO6xcodjazcnapJAACeQTi3c2CQKytWeNLoW3EZJxg4cR3fEBmVVU7Dk-1Ieae3gJ3R1H5LPcd04HuPu7YHVGZU7UtCIn6e0Yg7ead7NHgeJOzERd7TGhLx4xD36bnLg.04U9xjPOvvdbOatTUbFvwz4PUmUse1L2SrKpaTWBiuc&dib_tag=se&keywords=GeForce+RTX+5070+Ti&qid=1795973123&sr=8-12",
+          "title": "Gaming RTX 5070 Ti 16G Ventus 3X OC Graphics Card (16GB GDDR7, 256-bit, Extreme Performance: 2497 MHz, DisplayPort x 3 2.1a, HDMI 2.1b, NVIDIA Blackwell Architecture)",
+          "price": 1399.16,
+          "url": "https://www.amazon.com/MSI-Graphics-256-bit-Extreme-Performance/dp/B0DWHHSZH1/ref=sr_1_1?dib=eyJ2IjoiMSJ9.b6AXxFaV_OQ4xz8KIV_JP4Gp4og8iTQSmg8F8ss13haCZpbb4vrQZsfyW294nWBwdq8T70HzARxb1wc3-Mcncfo3RtzUPJwsg6W3ci2sgU_XL5LcePDPWkO3eh76rp8EPnmulgv1P-m7nGDkIPuv1v7MmXHKgfuf86TLT019jY9kn83_CY_aNU9W84jUCwSL0frI2yHqXXzSlTqdfjxUvVcWL7wRYXW7Zwog4m7JX48.oI3TUhOM1--5PirVsCnCWmNfZe3Wo7LHom3AyQ6sWIE&dib_tag=se&keywords=GeForce+RTX+5070+Ti&qid=1796082880&sr=8-1",
           "inStock": true
         }
       }
     },
     "GeForce RTX 5080": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:25:29.010Z",
+        "checkedAt": "2026-11-30T23:54:44.347Z",
         "listing": {
-          "title": "PNY - NVIDIA GeForce RTX 5080 Overclocked 16GB GDDR7 PCI Express 5.0 Graphics Card with Triple Fan - Black",
-          "price": 2349.99,
-          "url": "https://www.bestbuy.com/product/pny-nvidia-geforce-rtx-5080-overclocked-16gb-gddr7-pci-express-5-0-graphics-card-with-triple-fan-black/JXF2C46ZZH/sku/6616903",
+          "title": "ASUS - PRIME NVIDIA GeForce RTX 5080 EVO OC Edition 16GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+          "price": 2331.99,
+          "url": "https://www.bestbuy.com/product/asus-prime-nvidia-geforce-rtx-5080-evo-oc-edition-16gb-gddr7-pci-express-5-0-graphics-card-black/JJGHGSYL62/sku/12683740",
           "inStock": true
         }
       },
       "amazon": {
-        "checkedAt": "2026-11-29T17:25:30.362Z",
+        "checkedAt": "2026-11-30T23:54:46.634Z",
         "listing": {
           "title": "PNY NVIDIA GeForce RTX™ 5080 OC Triple-Fan Graphics Card",
-          "price": 2184.99,
-          "url": "https://www.amazon.com/PNY-GeForce-Overclocked-Graphics-2-9-Slot/dp/B0DTJFZ4YS/ref=sr_1_1?dib=eyJ2IjoiMSJ9.3fzTS05W65IMSS6nTvTuTSfDLVF2tqr3mFMlKTqHwBfCsjvVcWroyriUKQX9066rPEVMI6bpnukbpdsk5K10KH0Mng86VQibthjKk2ArvfJeio9k2VI8TbQiqjfKJRsRPmUNLVTRk4LUt5snwCYkEcpMmWC9r17pVtlJgcZYXzOtgOSU-MLG6xGQrxEgXMBgUeGsSGmSvdwO7spm5oYSa1cu8fiH0uapuDvR_KL3_xQ.faYdeLFJMu8uFtaVp7bLND7qM7NzrUw01mC0SAh5uZc&dib_tag=se&keywords=GeForce+RTX+5080&qid=1795973129&sr=8-1",
+          "price": 2119.97,
+          "url": "https://www.amazon.com/PNY-GeForce-Overclocked-Graphics-2-9-Slot/dp/B0DTJFZ4YS/ref=sr_1_1?dib=eyJ2IjoiMSJ9.3fzTS05W65IMSS6nTvTuTUC3LpMsyWhWn0Yw8izwWWIsJ2c3lKr_WL6zHS4nBZlenZNy5XD-Hvt-8BhbMXbn2vUNVyhGlvPxLivNkGgYAXc3YbLqsEAxuHhzGb4XPsy1ZYHGh7Rt6TjUEgJcrZnjx-Bs4gjxfla10oBJMR09P8uASnwgf_ZyYgmmojU09GpCtbp_3RG6hMRdtElPXz8FV6j1a_9i7dTDIVY2RvRqjHI.vJQUFA2BB4YP06kfy08lPFfEFx7G7yNzJBmD4_TqTHY&dib_tag=se&keywords=GeForce+RTX+5080&qid=1796082884&sr=8-1",
           "inStock": true
         }
       }
     },
     "Intel Core i3 12100F": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:25:34.803Z",
+        "checkedAt": "2026-11-30T23:54:49.243Z",
         "listing": {
           "title": "Intel - Core i3-12100F 12th Generation - 4 Core - 8 Thread - 3.3 to 4.3 GHz - LGA1700 - Desktop Processor",
           "price": 147.99,
@@ -141,18 +141,18 @@
         }
       },
       "amazon": {
-        "checkedAt": "2026-11-29T17:25:37.240Z",
+        "checkedAt": "2026-11-30T23:54:56.282Z",
         "listing": {
           "title": "Core™ i3-12100F 12th Generation Desktop Processor (Base Clock: 3.3GHz, 4 Cores, LGA1700, RAM DDR4 and DDR5 up to 128GB)",
           "price": 137.99,
-          "url": "https://www.amazon.com/Intel-i3-12100F-processor-Smart-Cache/dp/B09MDGKQLY/ref=sr_1_1?dib=eyJ2IjoiMSJ9.uNA79ynQirhBnkCHiRrT-w5WyZyUSdI0L0vGmnDSS-VGHWoqA2G163mp-dwM9o8WEfmeVZsiEW4oYlWQvj46H-8nhRD_kpNGaKCCE0sSq1OX8PszuYXHUkpSz5wm1yZ-PQbuyHoJJfEP5Tisma8ZqGjq0krHIJa4Mstmky_Py-G27lDUSveOCMfraGyDJx7lKuhOIwVopXny04_bi3AKo8pq2BMmpFEmWsBJ1s4jAqU.6Gv6Wby9jqWa1k8j0uRzUw1EHlOQ1uT_oK2b6g_iHf0&dib_tag=se&keywords=Intel+Core+i3+12100F&qid=1795973135&sr=8-1",
+          "url": "https://www.amazon.com/Intel-i3-12100F-processor-Smart-Cache/dp/B09MDGKQLY/ref=sr_1_1?dib=eyJ2IjoiMSJ9.uNA79ynQirhBnkCHiRrT-w5WyZyUSdI0L0vGmnDSS-UiiXNBak54m3BaF7M50QY9d4Z8UrUj52cfWb07zkTSulPBwyg6NY2rZ4HRiJUpb5KX8PszuYXHUkpSz5wm1yZ-PQbuyHoJJfEP5Tisma8ZqGjq0krHIJa4Mstmky_Py-G27lDUSveOCMfraGyDJx7lQ3MToMUjCjtgBd063i__GwdFl8Hjcq_ir4MfV_LFN0Y.loL3UWawPX57Jd7J_3UDKnRV1LxaOAI8syd8Ck_QdhA&dib_tag=se&keywords=Intel+Core+i3+12100F&qid=1796082894&sr=8-1",
           "inStock": true
         }
       }
     },
     "AMD Ryzen 5 5600": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:25:40.071Z",
+        "checkedAt": "2026-11-30T23:54:58.953Z",
         "listing": {
           "title": "AMD - Ryzen 5 5600 3.5 GHz Six-Core AM4 Processor - Black",
           "price": 159.99,
@@ -161,33 +161,33 @@
         }
       },
       "amazon": {
-        "checkedAt": "2026-11-29T17:25:42.240Z",
+        "checkedAt": "2026-11-30T23:55:02.950Z",
         "listing": {
           "title": "Ryzen 5 5600 6-Core, 12-Thread Unlocked Desktop Processor with Wraith Stealth Cooler",
           "price": 138.89,
-          "url": "https://www.amazon.com/AMD-5600-12-Thread-Unlocked-Processor/dp/B09VCHR1VH/ref=sr_1_3?dib=eyJ2IjoiMSJ9.7dHE2N_fCrBpJLn62DtULCKEK2N_P4Ikl9xwnRvGxxJz7XjlB_ZTapBcKTf3Fr24MEqIPPZUk1FAm5bisraGlz5wJ9Ua6nJvILVxunwHxDsBA43hAAF6W6yERBbI5FV3X-ELK37wGcl7ghkLOhVi55lvaaLnhg5n_1yiS5AwzFxmeW4mZtNLLxNjm3k7LvxKB2T-GZH6UbokQYxccTrE7OCPPHGwexEVnpCYDLddrYs.3DBz0kfGcdxtB6ONoJS1MQbMebu8ps_eUu8WZfxV5gY&dib_tag=se&keywords=AMD+Ryzen+5+5600&qid=1795973140&sr=8-3",
+          "url": "https://www.amazon.com/AMD-5600-12-Thread-Unlocked-Processor/dp/B09VCHR1VH/ref=sr_1_2?dib=eyJ2IjoiMSJ9.7dHE2N_fCrBpJLn62DtULM-PHp2FZAVGxjV37NNDLzWgph3bOGQW82hp99BVtQ-vMEqIPPZUk1FAm5bisraGlz5wJ9Ua6nJvILVxunwHxDvk2GKo3ByQ_-qQFfT9C_KJ6Jj8xOWbmsX3E8nfHqDYCJrLTsVLgepcuVmF4bIYn6LTuIoTDb2cbVRlILso2Ek_xWtTg2Jp3JMNOXM8rXtFebQ2R1NCmnqnqWq5O-yZQuw.h9om0UMStV3TyMZT3XnZBM-qu5Ix_hEPO1PBDEchRD8&dib_tag=se&keywords=AMD+Ryzen+5+5600&qid=1796082898&sr=8-2",
           "inStock": true
         }
       }
     },
     "AMD Ryzen 5 7600": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:25:44.825Z",
+        "checkedAt": "2026-11-30T23:55:05.074Z",
         "listing": null
       },
       "amazon": {
-        "checkedAt": "2026-11-29T17:25:46.370Z",
+        "checkedAt": "2026-11-30T23:55:08.204Z",
         "listing": {
           "title": "Ryzen 5 7600 6-Core, 12-Thread Unlocked Desktop Processor",
-          "price": 250.6,
-          "url": "https://www.amazon.com/AMD-7600-12-Thread-Unlocked-Processor/dp/B0BMQJWBDM/ref=sr_1_3?dib=eyJ2IjoiMSJ9.vcjh98wfbebADz505M-Zkz74I48smCyJu-eTLRgl99NI421B9l77wWsBFbGBzFN5736oLo5h_IuEaSDs_aIg1rfvwG17RfRd_uOcUzSzeB-deEnnqnoauE4E_8MQAreb9uYtkuALf7ULFJJeML2fRMCCdk5O1Mi-ARqlZ3LIT8C7mkksuD9VrfibiiZzWw6nPyneg0VSMFzDhSd2sZAlkfWhJJPOlraS39MGCrcxd3I.cWi1YG226wAIJQxufGAv8qiZ7k5nXJXBIJ90EfOhKvw&dib_tag=se&keywords=AMD+Ryzen+5+7600&qid=1795973145&sr=8-3",
+          "price": 263.95,
+          "url": "https://www.amazon.com/AMD-7600-12-Thread-Unlocked-Processor/dp/B0BMQJWBDM/ref=sr_1_3?dib=eyJ2IjoiMSJ9.vcjh98wfbebADz505M-Zkz74I48smCyJu-eTLRgl99NI421B9l77wWsBFbGBzFN5mbcGSDjfTSTD_i1R3-cz6GFRMAH8qLlF6yKXqZ2A8qjtCXOHo5nlET-sCC4xxhD98PINYFLomLOK-iVIhZCtsQtYzXI4ISCbsLrdJ83ryNRZAjofJGLRC5j6MppnCi86ScSO9SEpFDTnVp2vrJvvyeapaV3llZxHRxKUo-druAQ.6-A0Eek8wMPO7ZK9HDsRIkMhyTCybVFx3A1Xt5t3hpM&dib_tag=se&keywords=AMD+Ryzen+5+7600&qid=1796082905&sr=8-3",
           "inStock": true
         }
       }
     },
     "AMD Ryzen 7 9800X3D": {
       "bestbuy": {
-        "checkedAt": "2026-11-29T17:25:49.086Z",
+        "checkedAt": "2026-11-30T23:55:10.801Z",
         "listing": {
           "title": "AMD - Ryzen 7 9800X3D 8-Core - 16-Thread 4.7 GHz (5.2 GHz Max Boost) Socket AM5 PCI Express 5.0 Unlocked Desktop Processor - Silver",
           "price": 479,

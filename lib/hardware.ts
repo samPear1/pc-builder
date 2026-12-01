@@ -1,5 +1,6 @@
-import type { Requirements } from "@/lib/steam";
-import { estimatePerformance, type GameDemand, type PerformanceEstimate } from "@/lib/performance";
+// Relative imports (not "@/") because scripts/refresh-prices.mts loads this file with plain Node.
+import type { Requirements } from "./steam.ts";
+import { estimatePerformance, type GameDemand, type PerformanceEstimate } from "./performance.ts";
 
 /* -------------------------------------------------------------------------- */
 /*  Public types                                                              */

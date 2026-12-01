@@ -62,9 +62,38 @@ export async function searchSteamGames(
   if (!res.ok) throw new Error(`Steam search failed with ${res.status}`);
 
   const json = (await res.json()) as StoreSearchResponse;
-  return (json.items ?? [])
-    .filter((item) => item.type === "app")
+  const apps = (json.items ?? []).filter((item) => item.type === "app");
+
+  // Store search labels DLC, soundtracks and artbooks as "app" too, so check
+  // each result's real type. If a lookup fails, keep the result rather than
+  // hiding a game.
+  const types = await Promise.allSettled(apps.map((item) => getAppType(item.id)));
+  return apps
+    .filter((_, i) => {
+      const type = types[i];
+      return type.status === "rejected" || type.value === null || type.value === "game";
+    })
     .map((item) => ({ id: item.id, name: item.name, image: item.tiny_image }));
+}
+
+type AppTypeResponse = Record<string, { success: boolean; data?: { type?: string } }>;
+
+/**
+ * Steam's own type for an app: "game", "dlc", "music", "demo" and so on.
+ * Null when Steam doesn't say. Types never change, so this caches for a long time.
+ */
+async function getAppType(appId: number): Promise<string | null> {
+  "use cache";
+  cacheLife({ stale: 86400, revalidate: 604800, expire: 2592000 });
+
+  // `filters=basic` keeps the response small; Steam only allows one app per request.
+  const url = `${STORE}/api/appdetails?appids=${appId}&filters=basic`;
+  const res = await fetch(url, { next: { revalidate: 604800 } });
+  if (!res.ok) throw new Error(`Steam app type lookup failed with ${res.status}`);
+
+  const json = (await res.json()) as AppTypeResponse | null;
+  const entry = json?.[String(appId)];
+  return entry?.success ? (entry.data?.type ?? null) : null;
 }
 
 /**
